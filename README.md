@@ -19,6 +19,25 @@ This repository contains the finished **language book**, the **learning guide**,
 
 ---
 
+## Download
+
+| What | Download |
+|---|---|
+| **The book** (114 pages) | [PDF](dist/Easy-English-Book.pdf) · [DOCX](dist/Easy-English-Book.docx) · [HTML](dist/Easy-English-Book.html) |
+| **Learning guide** (12 lessons) | [PDF](dist/Easy-English-Learning-Guide.pdf) · [DOCX](dist/Easy-English-Learning-Guide.docx) · [HTML](dist/Easy-English-Learning-Guide.html) |
+| **500-word lexicon** | [CSV](book/easy-english-lexicon.csv) |
+| **Everything (ZIP)** | [Download repository](https://github.com/cwman402/easy-english/archive/refs/heads/main.zip) |
+
+Or clone it:
+
+```bash
+git clone https://github.com/cwman402/easy-english.git
+```
+
+Nothing needs to be installed to read the book or use the lexicon. To rebuild the PDFs/DOCX from source, see `tools/build.py`, `tools/build_pdf.py` and `tools/build_docx.py` (Python 3 + WeasyPrint / python-docx).
+
+---
+
 ## Watch the video
 
 - **YouTube:** https://youtu.be/3WNQaJJxPOM — *Easy English: The 500-Word English With No Tenses* (14:59)
