@@ -1,5 +1,8 @@
 # Easy English: The Half-Word English
 
+[![CI](https://github.com/cwman402/easy-english/actions/workflows/ci.yml/badge.svg)](https://github.com/cwman402/easy-english/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 **Half the words. All the meaning. No tense endings.**
 
 Easy English is a complete, speakable redesign of English. It keeps the familiar words, cuts the core vocabulary to **500 headwords**, and moves time out of the verb. Every verb, noun, pronoun, and adjective has one form. Past, present, and future are shown by small particles:
