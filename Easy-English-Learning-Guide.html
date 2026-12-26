@@ -1,0 +1,4050 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Easy English: The Learning Guide</title>
+<meta name="author" content="The Easy English Project">
+<meta name="description" content="Twelve lessons, a thirty-day plan, and everything you need to speak the half-word English">
+<style>/* Easy English print stylesheet for WeasyPrint */
+
+@page {
+  size: A4;
+  margin: 22mm 19mm 20mm 19mm;
+  @top-center {
+    content: string(chapter);
+    font-family: "DejaVu Sans", sans-serif;
+    font-size: 7.5pt;
+    color: #7a7468;
+    letter-spacing: 0.04em;
+  }
+  @bottom-center {
+    content: counter(page);
+    font-family: "DejaVu Sans", sans-serif;
+    font-size: 8pt;
+    color: #7a7468;
+  }
+}
+
+@page cover {
+  margin: 0;
+  @top-center { content: none; }
+  @bottom-center { content: none; }
+}
+
+@page toc {
+  @top-center { content: none; }
+}
+
+html {
+  font-family: "DejaVu Serif", "Liberation Serif", Georgia, serif;
+  font-size: 10.2pt;
+  line-height: 1.48;
+  color: #22201c;
+}
+
+body { margin: 0; }
+
+/* ---------- cover ---------- */
+
+.cover {
+  page: cover;
+  break-after: page;
+  width: 210mm;
+  height: 297mm;
+  box-sizing: border-box;
+  padding: 28mm 22mm 22mm 22mm;
+  background: #183a3f;
+  color: #f7f0e2;
+  position: relative;
+}
+
+.cover.guide { background: #3c2420; }
+
+.cover .kicker {
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 9pt;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #e6b86a;
+  margin-bottom: 18mm;
+}
+
+.cover h1 {
+  font-family: "DejaVu Serif", Georgia, serif;
+  font-size: 37pt;
+  line-height: 1.02;
+  font-weight: 700;
+  margin: 0 0 6mm 0;
+  color: #fffaf0;
+  break-before: avoid;
+  string-set: none;
+}
+
+.cover h2 {
+  font-family: "DejaVu Serif", Georgia, serif;
+  font-size: 16pt;
+  line-height: 1.25;
+  font-weight: 400;
+  font-style: italic;
+  margin: 0 0 14mm 0;
+  color: #e8dcc6;
+}
+
+.cover .rule {
+  width: 28mm;
+  height: 2.2mm;
+  background: #e6b86a;
+  margin: 0 0 12mm 0;
+}
+
+.cover .pitch {
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  color: #e8dcc6;
+  max-width: 135mm;
+  margin-bottom: 12mm;
+}
+
+.cover .sample {
+  width: 128mm;
+  border-left: 2mm solid #e6b86a;
+  padding: 4mm 0 4mm 6mm;
+  background: rgba(255, 255, 255, 0.055);
+  font-family: "DejaVu Sans Mono", monospace;
+  font-size: 12.5pt;
+  line-height: 1.75;
+  color: #fffaf0;
+}
+
+.cover .sample span {
+  display: block;
+  font-family: "DejaVu Serif", serif;
+  font-size: 9pt;
+  font-style: italic;
+  color: #d7c8ad;
+  margin: 0 0 3mm 0;
+}
+
+.cover .footer {
+  position: absolute;
+  left: 22mm;
+  right: 22mm;
+  bottom: 22mm;
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 8.5pt;
+  letter-spacing: 0.08em;
+  color: #cdbb9d;
+  border-top: 0.4pt solid rgba(230, 184, 106, 0.55);
+  padding-top: 4mm;
+}
+
+/* ---------- toc ---------- */
+
+.toc-page {
+  page: toc;
+  break-after: page;
+}
+
+.toc-page h1 {
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 22pt;
+  letter-spacing: 0.02em;
+  color: #183a3f;
+  margin: 0 0 9mm 0;
+  padding-bottom: 4mm;
+  border-bottom: 1.2pt solid #c9b48b;
+  break-before: avoid;
+  string-set: none;
+}
+
+.guide .toc-page h1 { color: #3c2420; }
+
+.toc-page ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 10.5pt;
+}
+
+.toc-page li {
+  margin: 0 0 3.2mm 0;
+  padding-bottom: 2.4mm;
+  border-bottom: 0.4pt solid #e1d8c8;
+}
+
+.toc-page li a {
+  color: #22201c;
+  text-decoration: none;
+}
+
+.toc-page li a::after {
+  content: target-counter(attr(href), page);
+  float: right;
+  color: #7a7468;
+  font-size: 9.5pt;
+}
+
+/* ---------- body ---------- */
+
+.content h1 {
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 21pt;
+  line-height: 1.16;
+  color: #183a3f;
+  margin: 0 0 7mm 0;
+  padding-bottom: 4mm;
+  border-bottom: 1.2pt solid #c9b48b;
+  break-before: page;
+  page-break-before: always;
+  string-set: chapter content();
+}
+
+.guide .content h1 { color: #3c2420; }
+
+.content h2 {
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 13.2pt;
+  line-height: 1.25;
+  color: #2c2a25;
+  margin: 8mm 0 2.6mm 0;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.content h3 {
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 11pt;
+  color: #3e3a33;
+  margin: 6mm 0 2mm 0;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.content p {
+  margin: 0 0 3.1mm 0;
+  orphans: 2;
+  widows: 2;
+}
+
+.content a { color: #1f5660; text-decoration: none; }
+
+.content strong { color: #171613; }
+
+.content blockquote {
+  margin: 4mm 0 5mm 0;
+  padding: 3.5mm 5mm;
+  background: #f4efe4;
+  border-left: 1.2mm solid #c9a35a;
+  font-size: 9.8pt;
+}
+
+.content blockquote p { margin: 0 0 1.8mm 0; }
+.content blockquote p:last-child { margin-bottom: 0; }
+
+.content hr {
+  border: none;
+  border-top: 0.4pt solid #ded4c2;
+  margin: 7mm 0;
+}
+
+.content ul, .content ol {
+  margin: 0 0 3.4mm 0;
+  padding-left: 6.5mm;
+}
+
+.content li { margin-bottom: 1.2mm; }
+
+.content code {
+  font-family: "DejaVu Sans Mono", monospace;
+  font-size: 0.88em;
+  background: #f1ebde;
+  padding: 0.3mm 1mm;
+  border-radius: 1.2mm;
+}
+
+.content pre {
+  font-family: "DejaVu Sans Mono", monospace;
+  font-size: 9.3pt;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #f4efe4;
+  border-left: 1.1mm solid #2a6570;
+  margin: 2.5mm 0 2.2mm 0;
+  padding: 3.2mm 4mm;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.guide .content pre { border-left-color: #8a4a3a; }
+
+.content pre code {
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  font-size: inherit;
+}
+
+.content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2.8mm 0 5mm 0;
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 8.7pt;
+  line-height: 1.38;
+}
+
+.content thead { display: table-header-group; }
+
+.content th {
+  background: #e9e1d1;
+  color: #22201c;
+  text-align: left;
+  font-weight: 700;
+  padding: 1.5mm 1.8mm;
+  border-bottom: 0.6pt solid #b9ab91;
+}
+
+.content td {
+  padding: 1.4mm 1.8mm;
+  border-bottom: 0.35pt solid #ded5c4;
+  vertical-align: top;
+}
+
+.content tr { break-inside: avoid; page-break-inside: avoid; }
+
+.content em { color: #4a453c; }
+
+.content p > em:only-child {
+  color: #5c574e;
+  font-size: 9.8pt;
+}
+
+/* keep the 500-row lexicon readable */
+.content table td:first-child { white-space: nowrap; }
+.content h2#alphabetical-lexicon {
+  break-before: page;
+  page-break-before: always;
+}
+
+.cover, .toc-page, .content { overflow-wrap: break-word; }
+</style>
+</head>
+<body class="guide">
+
+<section class="cover guide">
+  <div class="kicker">Companion to the Half-Word English</div>
+  <h1>Easy English:<br>The Learning Guide</h1>
+  <h2>Twelve lessons, a thirty-day plan, and everything you need to speak the half-word English</h2>
+  <div class="rule"></div>
+  <div class="pitch">Half the words. All the meaning. No tense endings.<br>
+  Time goes in front of the verb: <strong>bin</strong> for past, <strong>now</strong> for present, <strong>wil</strong> for future.</div>
+  <div class="sample">
+    Mi bin go.<span>I went.</span>
+    Mi now go.<span>I go now.</span>
+    Mi wil go.<span>I will go.</span>
+  </div>
+  <div class="footer">12 lessons · 100+ drills · answer key · final test</div>
+</section>
+
+
+<section class="toc-page">
+  <h1>Contents</h1>
+  <ol>
+    <li><a href="#lesson-1-one-form-seven-pronouns-and-be">Lesson 1. One form, seven pronouns, and be</a></li><li><a href="#lesson-2-nouns-without-articles-or-plurals">Lesson 2. Nouns without articles or plurals</a></li><li><a href="#lesson-3-time-particles-bin-now-wil">Lesson 3. Time particles: bin, now, wil</a></li><li><a href="#lesson-4-negation-and-yesno-questions">Lesson 4. Negation and yes/no questions</a></li><li><a href="#lesson-5-the-verb-group-modals-and-verb-chains">Lesson 5. The verb group, modals, and verb chains</a></li><li><a href="#lesson-6-aspect-in-depth-dun-de-and-the-twelve-forms">Lesson 6. Aspect in depth: dun, de, and the twelve forms</a></li><li><a href="#lesson-7-question-words-and-information-questions">Lesson 7. Question words and information questions</a></li><li><a href="#lesson-8-adjectives-adverbs-comparison-and-zero-conversion">Lesson 8. Adjectives, adverbs, comparison, and zero conversion</a></li><li><a href="#lesson-9-possession-place-and-prepositions">Lesson 9. Possession, place, and prepositions</a></li><li><a href="#lesson-10-connectors-clauses-conditionals-and-reported-speech">Lesson 10. Connectors, clauses, conditionals, and reported speech</a></li><li><a href="#lesson-11-word-building-and-paraphrase">Lesson 11. Word building and paraphrase</a></li><li><a href="#lesson-12-reading-writing-and-fluency">Lesson 12. Reading, writing, and fluency</a></li><li><a href="#answer-key">Answer Key</a></li>
+  </ol>
+</section>
+
+<main class="content">
+<h2 id="welcome">Welcome</h2>
+<p>You already know most of the words. This guide teaches you the grammar.</p>
+<p>Easy English is English with the endings and auxiliaries removed. Every word keeps one form. Time is shown by a particle: <strong>bin</strong> for past, <strong>now</strong> for present (optional), <strong>wil</strong> for future. Aspect is shown by <strong>dun</strong> (completed) and <strong>de</strong> (ongoing). The verb never changes.</p>
+<p>This guide is a complete course. It has twelve lessons, more than a hundred drills, a full answer key, a thirty-day study plan, a starter vocabulary, and a final test. You do not need a teacher to use it. You need a notebook, twenty minutes a day, and the willingness to say short sentences out loud.</p>
+<h2 id="what-you-need">What you need</h2>
+<ul>
+<li>This guide.</li>
+<li>The companion book, <em>Easy English: The Half-Word English</em>, for the full grammar explanations, readings, reference tables, and the 500-word Core Lexicon.</li>
+<li>A notebook or a notes file.</li>
+<li>A timer. Twenty minutes a day is enough.</li>
+<li>Your voice. Read every Easy English example aloud. The grammar is small, but the mouth needs practice.</li>
+</ul>
+<h2 id="how-each-lesson-works">How each lesson works</h2>
+<p>Every lesson has the same shape:</p>
+<ol>
+<li><strong>Goal</strong> — what you will be able to do by the end.</li>
+<li><strong>Core notes</strong> — the minimum grammar for the lesson, with examples.</li>
+<li><strong>Patterns</strong> — a few sentence frames to practice aloud.</li>
+<li><strong>Drills</strong> — four short parts:
+   - <strong>A. Fill in</strong> — choose or complete the particle or word.
+   - <strong>B. Translate</strong> — English to Easy English.
+   - <strong>C. Correct</strong> — find the English habit that broke the rule.
+   - <strong>D. Write</strong> — two or three sentences of your own.</li>
+<li><strong>Answer key</strong> — all answers are at the end of the guide. Write your answers first; then check.</li>
+</ol>
+<p>The lessons are short on purpose. Do one lesson over two days:</p>
+<ul>
+<li><strong>Day 1:</strong> Read the notes aloud, copy the examples, do Parts A and B.</li>
+<li><strong>Day 2:</strong> Review the notes, do Parts C and D, check the answer key, and read your answers aloud.</li>
+</ul>
+<h2 id="the-thirty-day-plan">The thirty-day plan</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Day</th>
+<th>Work</th>
+<th>Done</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td>Lesson 1: notes, examples, Drills A–B</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td>Lesson 1: Drills C–D, check answers, read aloud</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td>Lesson 2: notes, examples, Drills A–B</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td>Lesson 2: Drills C–D, check answers</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td>Lesson 3: notes, examples, Drills A–B</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td>Lesson 3: Drills C–D, check answers</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td>Review Lessons 1–3; write five sentences about your week</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td>Lesson 4: notes, examples, Drills A–B</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td>Lesson 4: Drills C–D, check answers</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td>Lesson 5: notes, examples, Drills A–B</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">11</td>
+<td>Lesson 5: Drills C–D, check answers</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">12</td>
+<td>Lesson 6: notes, examples, Drills A–B</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">13</td>
+<td>Lesson 6: Drills C–D, check answers</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">14</td>
+<td>Review Lessons 4–6; write a short dialogue</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">15</td>
+<td>Lesson 7: notes, examples, Drills A–B</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">16</td>
+<td>Lesson 7: Drills C–D, check answers</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">17</td>
+<td>Lesson 8: notes, examples, Drills A–B</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">18</td>
+<td>Lesson 8: Drills C–D, check answers</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">19</td>
+<td>Lesson 9: notes, examples, Drills A–B</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">20</td>
+<td>Lesson 9: Drills C–D, check answers</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">21</td>
+<td>Review Lessons 7–9; describe your home and city aloud</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">22</td>
+<td>Lesson 10: notes, examples, Drills A–B</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">23</td>
+<td>Lesson 10: Drills C–D, check answers</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">24</td>
+<td>Lesson 11: notes, examples, Drills A–B</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">25</td>
+<td>Lesson 11: Drills C–D, check answers</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">26</td>
+<td>Lesson 12: reading and questions</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">27</td>
+<td>Lesson 12: writing workshop</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">28</td>
+<td>Review all lessons; redo any drill you missed</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">29</td>
+<td>Final test (in Lesson 12); check answers</td>
+<td>☐</td>
+</tr>
+<tr>
+<td style="text-align: right;">30</td>
+<td>Speak for five minutes and write one page in Easy English</td>
+<td>☐</td>
+</tr>
+</tbody>
+</table>
+<p>If you already speak English well, you can compress the plan to fourteen days by doing one lesson per day and using Day 7, 14, 21, and 28 as review days. If English is new to you, take two days per lesson and add vocabulary review.</p>
+<h2 id="the-seven-rules-on-one-page">The seven rules on one page</h2>
+<ol>
+<li><strong>One word, one form.</strong> No tense endings, plural endings, person endings, case changes, <em>-er/-est</em>, or <em>-ly</em>.</li>
+<li><strong>Time goes before the verb.</strong> <strong>bin</strong> = past; <strong>now</strong> = present (optional); <strong>wil</strong> = future. Present is the default.</li>
+<li><strong>Aspect is optional and outside the verb.</strong> <strong>dun</strong> = completed; <strong>de</strong> = ongoing.</li>
+<li><strong><code>be</code> links; <code>de</code> does actions.</strong> <strong>Mi be happy.</strong> <strong>Mi de read.</strong> <strong>Mi be person that teach.</strong></li>
+<li><strong>No articles, no plural <code>-s</code>, no possessive <code>'s</code>.</strong> <strong>book</strong>, <strong>plu book</strong>, <strong>mi book</strong>, <strong>book of Jan</strong>.</li>
+<li><strong>Questions use statement order.</strong> Question word first; question mark or rising intonation for yes/no.</li>
+<li><strong>One idea per sentence.</strong> Repeat the time particle when the time changes.</li>
+</ol>
+<h2 id="the-one-page-cheat-sheet">The one-page cheat sheet</h2>
+<h3 id="pronouns">Pronouns</h3>
+<table>
+<thead>
+<tr>
+<th>Pronoun</th>
+<th>Meaning</th>
+<th>Subject</th>
+<th>Object</th>
+<th>Possessive</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>mi</strong></td>
+<td>I, me, my</td>
+<td><strong>Mi go.</strong></td>
+<td><strong>See mi.</strong></td>
+<td><strong>mi book</strong></td>
+</tr>
+<tr>
+<td><strong>yu</strong></td>
+<td>you, your</td>
+<td><strong>Yu go.</strong></td>
+<td><strong>See yu.</strong></td>
+<td><strong>yu book</strong></td>
+</tr>
+<tr>
+<td><strong>hi</strong></td>
+<td>he, him, his</td>
+<td><strong>Hi go.</strong></td>
+<td><strong>See hi.</strong></td>
+<td><strong>hi book</strong></td>
+</tr>
+<tr>
+<td><strong>shi</strong></td>
+<td>she, her</td>
+<td><strong>Shi go.</strong></td>
+<td><strong>See shi.</strong></td>
+<td><strong>shi book</strong></td>
+</tr>
+<tr>
+<td><strong>it</strong></td>
+<td>it, its</td>
+<td><strong>It go.</strong></td>
+<td><strong>See it.</strong></td>
+<td><strong>it leg</strong></td>
+</tr>
+<tr>
+<td><strong>wi</strong></td>
+<td>we, us, our</td>
+<td><strong>Wi go.</strong></td>
+<td><strong>See wi.</strong></td>
+<td><strong>wi book</strong></td>
+</tr>
+<tr>
+<td><strong>dem</strong></td>
+<td>they, them, their (one or many)</td>
+<td><strong>Dem go.</strong></td>
+<td><strong>See dem.</strong></td>
+<td><strong>dem book</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="verb-group">Verb group</h3>
+<blockquote>
+<p><strong>Subject — Time — no/never — Modal — dun — de — Verb/Predicate — Rest</strong></p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Slot</th>
+<th>Words</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Time</td>
+<td><strong>bin / now / wil</strong></td>
+<td>past / present (optional) / future</td>
+</tr>
+<tr>
+<td>Negation</td>
+<td><strong>no / never</strong></td>
+<td>not / never</td>
+</tr>
+<tr>
+<td>Modal</td>
+<td><strong>can / must / should</strong></td>
+<td>can / must / should</td>
+</tr>
+<tr>
+<td>Perfect</td>
+<td><strong>dun</strong></td>
+<td>completed</td>
+</tr>
+<tr>
+<td>Progressive</td>
+<td><strong>de</strong></td>
+<td>ongoing action</td>
+</tr>
+<tr>
+<td>Verb/Predicate</td>
+<td>any verb; <strong>be</strong> + noun/adjective/place</td>
+<td>action or state</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Restrictions:</strong> no <strong>dun</strong> with a modal; no <strong>de</strong> before <strong>be</strong>.</p>
+<h3 id="the-twelve-forms-of-work">The twelve forms of <code>work</code></h3>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Simple</th>
+<th>Progressive</th>
+<th>Perfect</th>
+<th>Perfect progressive</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>present</td>
+<td><strong>Mi work.</strong></td>
+<td><strong>Mi de work.</strong></td>
+<td><strong>Mi dun work.</strong></td>
+<td><strong>Mi dun de work.</strong></td>
+</tr>
+<tr>
+<td>past</td>
+<td><strong>Mi bin work.</strong></td>
+<td><strong>Mi bin de work.</strong></td>
+<td><strong>Mi bin dun work.</strong></td>
+<td><strong>Mi bin dun de work.</strong></td>
+</tr>
+<tr>
+<td>future</td>
+<td><strong>Mi wil work.</strong></td>
+<td><strong>Mi wil de work.</strong></td>
+<td><strong>Mi wil dun work.</strong></td>
+<td><strong>Mi wil dun de work.</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="questions">Questions</h3>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Pattern</th>
+<th>Example</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>yes/no</td>
+<td>statement + <code>?</code></td>
+<td><strong>Yu bin go?</strong></td>
+<td>Did you go?</td>
+</tr>
+<tr>
+<td>question word</td>
+<td>question word + statement</td>
+<td><strong>Where yu live?</strong></td>
+<td>Where do you live?</td>
+</tr>
+<tr>
+<td><code>be</code> question</td>
+<td>question word + subject + <strong>be</strong></td>
+<td><strong>What this be?</strong></td>
+<td>What is this?</td>
+</tr>
+<tr>
+<td>tag</td>
+<td>statement + <strong>right?</strong></td>
+<td><strong>Yu bin go, right?</strong></td>
+<td>You went, right?</td>
+</tr>
+</tbody>
+</table>
+<h3 id="five-phrases-to-start">Five phrases to start</h3>
+<table>
+<thead>
+<tr>
+<th>Easy English</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Hello. How yu be?</strong></td>
+<td>Hello. How are you?</td>
+</tr>
+<tr>
+<td><strong>Mi be good, thank yu.</strong></td>
+<td>I am fine, thank you.</td>
+</tr>
+<tr>
+<td><strong>Mi no understand.</strong></td>
+<td>I don't understand.</td>
+</tr>
+<tr>
+<td><strong>Please talk slow.</strong></td>
+<td>Please speak slowly.</td>
+</tr>
+<tr>
+<td><strong>Yu can say it again, please?</strong></td>
+<td>Can you say it again, please?</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a-note-on-the-answer-key">A note on the answer key</h2>
+<p>The answer key begins after Lesson 12. For translation drills, one correct answer is given; sometimes an alternative is shown in parentheses. For writing drills, a sample answer is given. Your sentence does not have to match the sample word for word. It has to follow the seven rules.</p>
+<p>Now turn the page and begin.</p>
+<hr />
+<h1 id="lesson-1-one-form-seven-pronouns-and-be">Lesson 1. One form, seven pronouns, and <code>be</code></h1>
+<p><strong>Goal:</strong> Say who someone is, what they are like, where they are, and what they see or do — using invariant words and the seven Easy English pronouns.</p>
+<h2 id="11-the-first-habit-the-word-never-changes">1.1 The first habit: the word never changes</h2>
+<p>In English, the same idea changes shape:</p>
+<ul>
+<li><em>I go. You go. He goes. We go. They go.</em></li>
+<li><em>I see him. He sees me. My book. His book.</em></li>
+</ul>
+<p>In Easy English, the word stays still:</p>
+<pre><code class="language-te">Mi go.
+Yu go.
+Hi go.
+Wi go.
+Dem go.
+</code></pre>
+<p><em>I go. / You go. / He goes. / We go. / They go.</em></p>
+<pre><code class="language-te">Mi see yu.
+Yu see mi.
+Hi see shi.
+Shi see hi.
+</code></pre>
+<p><em>I see you. / You see me. / He sees her. / She sees him.</em></p>
+<p>There is no <em>-s</em> on the verb. There is no <em>he/she</em> change in the pronoun. The word is always the same word.</p>
+<h2 id="12-the-seven-pronouns">1.2 The seven pronouns</h2>
+<table>
+<thead>
+<tr>
+<th>Pronoun</th>
+<th>English</th>
+<th>Subject</th>
+<th>Object</th>
+<th>Possessive</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>mi</strong></td>
+<td>I, me, my</td>
+<td><strong>Mi go.</strong></td>
+<td><strong>See mi.</strong></td>
+<td><strong>mi book</strong></td>
+</tr>
+<tr>
+<td><strong>yu</strong></td>
+<td>you, your</td>
+<td><strong>Yu go.</strong></td>
+<td><strong>See yu.</strong></td>
+<td><strong>yu book</strong></td>
+</tr>
+<tr>
+<td><strong>hi</strong></td>
+<td>he, him, his</td>
+<td><strong>Hi go.</strong></td>
+<td><strong>See hi.</strong></td>
+<td><strong>hi book</strong></td>
+</tr>
+<tr>
+<td><strong>shi</strong></td>
+<td>she, her</td>
+<td><strong>Shi go.</strong></td>
+<td><strong>See shi.</strong></td>
+<td><strong>shi book</strong></td>
+</tr>
+<tr>
+<td><strong>it</strong></td>
+<td>it, its</td>
+<td><strong>It go.</strong></td>
+<td><strong>See it.</strong></td>
+<td><strong>it leg</strong></td>
+</tr>
+<tr>
+<td><strong>wi</strong></td>
+<td>we, us, our</td>
+<td><strong>Wi go.</strong></td>
+<td><strong>See wi.</strong></td>
+<td><strong>wi book</strong></td>
+</tr>
+<tr>
+<td><strong>dem</strong></td>
+<td>they, them, their (one or many)</td>
+<td><strong>Dem go.</strong></td>
+<td><strong>See dem.</strong></td>
+<td><strong>dem book</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>One word, three jobs.</strong> The position tells you the job:</p>
+<pre><code class="language-te">Mi see hi.
+Hi see mi.
+Mi book be new.
+Hi book be old.
+Dem house be big.
+Mi see dem.
+</code></pre>
+<p><em>I see him. / He sees me. / My book is new. / His book is old. / Their house is big. / I see them.</em></p>
+<p><strong><code>dem</code> is flexible.</strong> It can mean one person whose gender you do not want to specify, or a group:</p>
+<pre><code class="language-te">Dem be mi friend.
+Dem book be on table.
+Mi talk to dem.
+</code></pre>
+<p><em>They are my friend / They are my friends. / Their book is on the table. / I talk to them.</em></p>
+<p>There is no <em>he or she</em> problem: <strong>dem</strong> covers both.</p>
+<h2 id="13-be-the-only-link-verb">1.3 <code>be</code>: the only link verb</h2>
+<p><strong>Be</strong> means <em>am, is, are, was, were, been, being</em> — all of them. For now we use it in the present. It never changes for the subject.</p>
+<pre><code class="language-te">Mi be happy.
+Yu be happy.
+Hi be happy.
+Shi be happy.
+It be good.
+Wi be ready.
+Dem be here.
+</code></pre>
+<p><em>I am happy. / You are happy. / He is happy. / She is happy. / It is good. / We are ready. / They are here.</em></p>
+<p><strong>Be</strong> links the subject to:</p>
+<table>
+<thead>
+<tr>
+<th>What follows <code>be</code></th>
+<th>Example</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adjective (a state or quality)</td>
+<td><strong>Mi be tired.</strong></td>
+<td>I am tired.</td>
+</tr>
+<tr>
+<td>noun (identity or class)</td>
+<td><strong>Hi be mi brother.</strong></td>
+<td>He is my brother.</td>
+</tr>
+<tr>
+<td>role noun phrase</td>
+<td><strong>Shi be health person.</strong></td>
+<td>She is a doctor / health worker.</td>
+</tr>
+<tr>
+<td>place</td>
+<td><strong>Wi be at school.</strong></td>
+<td>We are at school.</td>
+</tr>
+</tbody>
+</table>
+<p>More examples:</p>
+<pre><code class="language-te">Shi be mi sister.
+Dem be mi family.
+Health person be at health house.
+Book be on table.
+Cat be under chair.
+It be good.
+</code></pre>
+<p><em>She is my sister. / They are my family. / The doctor is at the hospital. / The book is on the table. / The cat is under the chair. / It is good.</em></p>
+<p>Notice <strong>health person</strong> (doctor) and <strong>health house</strong> (hospital). They are noun + noun compounds. Easy English builds many words this way; we will practice it in Lesson 11.</p>
+<h2 id="14-action-verbs-are-invariant-too">1.4 Action verbs are invariant too</h2>
+<p>A simple action sentence is <strong>subject + verb + object</strong> or <strong>subject + verb + place</strong>. The verb never takes <em>-s</em>:</p>
+<pre><code class="language-te">Mi see hi.
+Shi see mi.
+Hi talk to shi.
+Wi live in city.
+Dem work at school.
+Mi like this book.
+</code></pre>
+<p><em>I see him. / She sees me. / He talks to her. / We live in the city. / They work at the school. / I like this book.</em></p>
+<p>Do not say <em>Hi sees mi</em> or <em>Shi talks</em>. Say <strong>Hi see mi</strong> and <strong>Shi talk</strong>.</p>
+<h2 id="15-self-myself-yourself-himself-herself-ourselves-themselves">1.5 <code>self</code>: myself, yourself, himself, herself, ourselves, themselves</h2>
+<p><strong>Self</strong> is the reflexive word. It goes in the object position and points back to the subject:</p>
+<pre><code class="language-te">Mi see self in water.
+Hi hurt self.
+Shi talk to self.
+Yu believe in self.
+Dem care for self.
+</code></pre>
+<p><em>I see myself in the water. / He hurts himself. / She talks to herself. / You believe in yourself. / They care for themselves.</em></p>
+<p>For emphasis, put <strong>pronoun + self</strong> in the subject position:</p>
+<pre><code class="language-te">Mi self do it.
+Yu self do it.
+Wi self do it.
+Dem self say it.
+</code></pre>
+<p><em>I myself do it. / You yourself do it. / We ourselves do it. / They themselves say it.</em></p>
+<p>Do not say <em>Mi see mi</em> for “I see myself.” Say <strong>Mi see self</strong>.</p>
+<h2 id="16-be-and-action-verbs">1.6 <code>be</code> and action verbs</h2>
+<p>Compare:</p>
+<table>
+<thead>
+<tr>
+<th>Easy English</th>
+<th>Meaning</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mi be happy.</strong></td>
+<td>I am happy.</td>
+<td>state → <strong>be</strong></td>
+</tr>
+<tr>
+<td><strong>Mi see hi.</strong></td>
+<td>I see him.</td>
+<td>action → ordinary verb</td>
+</tr>
+<tr>
+<td><strong>Mi be at school.</strong></td>
+<td>I am at school.</td>
+<td>place → <strong>be</strong></td>
+</tr>
+<tr>
+<td><strong>Mi go to school.</strong></td>
+<td>I go to school.</td>
+<td>action → ordinary verb</td>
+</tr>
+<tr>
+<td><strong>Hi be mi friend.</strong></td>
+<td>He is my friend.</td>
+<td>identity → <strong>be</strong></td>
+</tr>
+<tr>
+<td><strong>Hi help mi.</strong></td>
+<td>He helps me.</td>
+<td>action → ordinary verb</td>
+</tr>
+</tbody>
+</table>
+<p>The rule for now is simple: use <strong>be</strong> for <em>am / is / are</em>, and use the ordinary verb for actions.</p>
+<h2 id="17-patterns-to-say-aloud">1.7 Patterns to say aloud</h2>
+<p>Practice these frames with different words:</p>
+<ul>
+<li><strong>Mi be ___ .</strong> → <strong>Mi be happy.</strong> / <strong>Mi be at home.</strong> / <strong>Mi be tired.</strong></li>
+<li><strong>___ be mi friend.</strong> → <strong>Shi be mi friend.</strong> / <strong>Hi be mi friend.</strong> / <strong>Dem be mi friend.</strong></li>
+<li><strong>Mi see ___ .</strong> → <strong>Mi see yu.</strong> / <strong>Mi see hi.</strong> / <strong>Mi see dem.</strong></li>
+<li><strong>___ book be ___ .</strong> → <strong>Mi book be new.</strong> / <strong>Hi book be old.</strong> / <strong>Dem book be good.</strong></li>
+<li><strong>Mi be at ___ .</strong> → <strong>Mi be at school.</strong> / <strong>Mi be at home.</strong> / <strong>Mi be at park.</strong></li>
+</ul>
+<h2 id="drills">Drills</h2>
+<h3 id="a-fill-in-the-pronoun">A. Fill in the pronoun</h3>
+<ol>
+<li>(I) ___ be happy.</li>
+<li>(She) ___ see mi.</li>
+<li>(They) ___ book be new.</li>
+<li>(We) ___ be ready.</li>
+<li>(He) Mi see ___.</li>
+<li>(You) ___ be mi friend.</li>
+</ol>
+<h3 id="b-translate-into-easy-english">B. Translate into Easy English</h3>
+<ol>
+<li>I am happy.</li>
+<li>You are my friend.</li>
+<li>She sees him.</li>
+<li>Their house is big.</li>
+<li>We are at school.</li>
+<li>He talks to himself.</li>
+<li>I myself do it.</li>
+</ol>
+<h3 id="c-correct-the-mistake">C. Correct the mistake</h3>
+<ol>
+<li><em>Mi am happy.</em></li>
+<li><em>Hi is mi friend.</em></li>
+<li><em>Mi see mi in water.</em> (Meant: I see myself in the water.)</li>
+<li><em>Dem house are big.</em></li>
+</ol>
+<h3 id="d-write">D. Write</h3>
+<ol>
+<li>Introduce yourself in three Easy English sentences. Use <strong>Mi be ...</strong> at least once.</li>
+<li>Describe a friend in three Easy English sentences. Use <strong>Shi be ...</strong> or <strong>Hi be ...</strong> at least once.</li>
+</ol>
+<p>Check your answers in the Answer Key at the end of the guide. Read every correct answer aloud.</p>
+<hr />
+<h1 id="lesson-2-nouns-without-articles-or-plurals">Lesson 2. Nouns without articles or plurals</h1>
+<p><strong>Goal:</strong> Talk about one thing, many things, amounts, ownership, and existence without <em>a, an, the</em>, plural <em>-s</em>, or possessive <em>'s</em>.</p>
+<h2 id="21-no-articles-a-book-the-book-books">2.1 No articles: a book, the book, books</h2>
+<p>Easy English has no word for <em>a</em>, <em>an</em>, or <em>the</em>. A bare noun can mean all three:</p>
+<pre><code class="language-te">Book be on table.
+Mi see book.
+Book be good.
+</code></pre>
+<p><em>The book is on the table. / I see a book. / Books are good.</em></p>
+<p>Context and position do the work. If you need to be explicit, use <strong>one</strong> for “a/an” and <strong>this/that</strong> for “this/that”:</p>
+<pre><code class="language-te">Mi see one book.
+Mi see this book.
+Mi see that book.
+Mi want this book, no that book.
+</code></pre>
+<p><em>I see a book. / I see this book. / I see that book. / I want this book, not that book.</em></p>
+<h2 id="22-no-plural-ending">2.2 No plural ending</h2>
+<p>A noun never adds <em>-s</em>. Number is shown by a number, a quantity word, <strong>plu</strong>, or context:</p>
+<table>
+<thead>
+<tr>
+<th>Easy English</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>one book</strong></td>
+<td>one book / a book</td>
+</tr>
+<tr>
+<td><strong>two book</strong></td>
+<td>two books</td>
+</tr>
+<tr>
+<td><strong>three book</strong></td>
+<td>three books</td>
+</tr>
+<tr>
+<td><strong>many book</strong></td>
+<td>many books</td>
+</tr>
+<tr>
+<td><strong>few book</strong></td>
+<td>few books</td>
+</tr>
+<tr>
+<td><strong>some book</strong></td>
+<td>some books</td>
+</tr>
+<tr>
+<td><strong>all book</strong></td>
+<td>all the books / all books</td>
+</tr>
+<tr>
+<td><strong>plu book</strong></td>
+<td>books</td>
+</tr>
+<tr>
+<td><strong>book</strong></td>
+<td>a book, the book, or books in general</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Plu</strong> is optional. Use it when the plural is not already clear, or when you want to emphasize “more than one”:</p>
+<pre><code class="language-te">Plu book be new.
+Mi like plu book.
+This plu book be new.
+That plu book be old.
+</code></pre>
+<p><em>The books are new. / I like books. / These books are new. / Those books are old.</em></p>
+<p>Do not use <strong>plu</strong> with a number or quantity word: <strong>two book</strong>, <strong>many book</strong>, <strong>some book</strong>, not <em>two plu book</em>.</p>
+<p>English irregular plurals disappear:</p>
+<pre><code class="language-te">one child, two child
+one foot, two foot
+one tooth, many tooth
+one man, two man
+one woman, two woman
+</code></pre>
+<p><em>one child, two children / one foot, two feet / one tooth, many teeth / one man, two men / one woman, two women</em></p>
+<h2 id="23-quantities">2.3 Quantities</h2>
+<p>Quantifiers go before the noun:</p>
+<table>
+<thead>
+<tr>
+<th>Word</th>
+<th>Meaning</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>one</strong></td>
+<td>one; a/an</td>
+<td><strong>one book</strong></td>
+</tr>
+<tr>
+<td><strong>some</strong></td>
+<td>some</td>
+<td><strong>some water</strong></td>
+</tr>
+<tr>
+<td><strong>any</strong></td>
+<td>any</td>
+<td><strong>any book</strong></td>
+</tr>
+<tr>
+<td><strong>all</strong></td>
+<td>all</td>
+<td><strong>all book</strong></td>
+</tr>
+<tr>
+<td><strong>every</strong></td>
+<td>every, each</td>
+<td><strong>every day</strong></td>
+</tr>
+<tr>
+<td><strong>many</strong></td>
+<td>many, much</td>
+<td><strong>many person</strong>, <strong>many water</strong></td>
+</tr>
+<tr>
+<td><strong>few</strong></td>
+<td>few, little (quantity)</td>
+<td><strong>few friend</strong></td>
+</tr>
+<tr>
+<td><strong>more</strong></td>
+<td>more</td>
+<td><strong>more rice</strong></td>
+</tr>
+<tr>
+<td><strong>most</strong></td>
+<td>most</td>
+<td><strong>most person</strong></td>
+</tr>
+<tr>
+<td><strong>less</strong></td>
+<td>less, fewer</td>
+<td><strong>less sugar</strong></td>
+</tr>
+<tr>
+<td><strong>least</strong></td>
+<td>least</td>
+<td><strong>least time</strong></td>
+</tr>
+<tr>
+<td><strong>enough</strong></td>
+<td>enough</td>
+<td><strong>enough money</strong></td>
+</tr>
+<tr>
+<td><strong>other</strong></td>
+<td>other, another</td>
+<td><strong>other book</strong></td>
+</tr>
+<tr>
+<td><strong>same</strong></td>
+<td>same</td>
+<td><strong>same day</strong></td>
+</tr>
+<tr>
+<td><strong>no</strong></td>
+<td>no, not any</td>
+<td><strong>no time</strong></td>
+</tr>
+<tr>
+<td><strong>half</strong></td>
+<td>half</td>
+<td><strong>half hour</strong>, <strong>half book</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Many</strong> covers both “many” and “much.” Easy English does not mark nouns as countable or uncountable:</p>
+<pre><code class="language-te">Mi have many book.
+Mi have many water.
+Mi have few friend.
+Mi have few money.
+</code></pre>
+<p><em>I have many books. / I have much water. / I have few friends. / I have little money.</em></p>
+<p>When you select from a group, use <strong>of</strong>:</p>
+<pre><code class="language-te">Some of dem be sick.
+All of wi be ready.
+One of book be new.
+Most of rice be on plate.
+</code></pre>
+<p><em>Some of them are sick. / All of us are ready. / One of the books is new. / Most of the rice is on the plate.</em></p>
+<h2 id="24-possession-without-apostrophes">2.4 Possession without apostrophes</h2>
+<p>There are two ways to show possession:</p>
+<ol>
+<li><strong>Owner before noun:</strong> <strong>mi book</strong>, <strong>Jan book</strong>.</li>
+<li><strong>Noun + of + owner:</strong> <strong>book of mi</strong>, <strong>book of Jan</strong>.</li>
+</ol>
+<pre><code class="language-te">Mi book be new.
+Jan book be new.
+Book of Jan be new.
+Book of mi be new.
+Dem book be on table.
+</code></pre>
+<p><em>My book is new. / Jan's book is new. / Jan's book is new. / My book is new. / Their book is on the table.</em></p>
+<p>No apostrophe. No <em>'s</em>. No <em>mine</em> or <em>yours</em>.</p>
+<p>For “whose,” ask <strong>This be book of who?</strong> and answer <strong>It be book of mi</strong> or <strong>It be book of Jan</strong>.</p>
+<h2 id="25-there-be-something-exists">2.5 <code>There be</code>: something exists</h2>
+<p>Use <strong>there</strong> as the subject and <strong>be</strong> as the verb:</p>
+<pre><code class="language-te">There be book on table.
+There be plu book on table.
+There no be water in bottle.
+There be many person in room.
+There no be enough time.
+</code></pre>
+<p><em>There is a book on the table. / There are books on the table. / There is no water in the bottle. / There are many people in the room. / There is not enough time.</em></p>
+<p>The pattern is:</p>
+<blockquote>
+<p><strong>there + time + no + be + thing + place</strong></p>
+</blockquote>
+<p>For now, use the present: <strong>There be ...</strong> and <strong>There no be ...</strong>. In Lesson 3 you will add <strong>bin</strong> and <strong>wil</strong>: <strong>There bin be ...</strong>, <strong>There wil be ...</strong>.</p>
+<p>Do not confuse <strong>there be</strong> (existence) with <strong>be there</strong> (location):</p>
+<pre><code class="language-te">There be book on table.
+Book be there.
+</code></pre>
+<p><em>There is a book on the table. / The book is there.</em></p>
+<h2 id="26-compound-nouns">2.6 Compound nouns</h2>
+<p>Two nouns can sit together, modifier first, head last:</p>
+<table>
+<thead>
+<tr>
+<th>Easy English</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>book shop</strong></td>
+<td>bookshop</td>
+</tr>
+<tr>
+<td><strong>school bag</strong></td>
+<td>schoolbag</td>
+</tr>
+<tr>
+<td><strong>water bottle</strong></td>
+<td>water bottle</td>
+</tr>
+<tr>
+<td><strong>house key</strong></td>
+<td>house key</td>
+</tr>
+<tr>
+<td><strong>table leg</strong></td>
+<td>table leg</td>
+</tr>
+<tr>
+<td><strong>word book</strong></td>
+<td>dictionary</td>
+</tr>
+<tr>
+<td><strong>news paper</strong></td>
+<td>newspaper</td>
+</tr>
+<tr>
+<td><strong>health house</strong></td>
+<td>hospital</td>
+</tr>
+<tr>
+<td><strong>food shop</strong></td>
+<td>restaurant, food shop</td>
+</tr>
+<tr>
+<td><strong>sleep room</strong></td>
+<td>bedroom</td>
+</tr>
+<tr>
+<td><strong>cook room</strong></td>
+<td>kitchen</td>
+</tr>
+<tr>
+<td><strong>wash room</strong></td>
+<td>bathroom</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-te">Mi go to book shop.
+Mi want word book.
+Health house be near school.
+Mi sleep in sleep room.
+Mi eat morning food with mi family.
+</code></pre>
+<p><em>I go to the bookshop. / I want a dictionary. / The hospital is near the school. / I sleep in the bedroom. / I eat breakfast with my family.</em></p>
+<p>No hyphen. No plural ending on the first noun. No <em>-ing</em>: <strong>sleep room</strong>, not <em>sleeping room</em>.</p>
+<h2 id="27-patterns-to-say-aloud">2.7 Patterns to say aloud</h2>
+<ul>
+<li><strong>___ book be on table.</strong></li>
+<li><strong>Mi have ___ book.</strong> → <strong>Mi have two book.</strong> / <strong>Mi have many book.</strong> / <strong>Mi have no book.</strong></li>
+<li><strong>There be ___ .</strong> → <strong>There be book on table.</strong> / <strong>There be plu book on table.</strong></li>
+<li><strong>There no be ___ .</strong> → <strong>There no be water in bottle.</strong></li>
+<li><strong>___ be book of ___ .</strong> → <strong>This be book of Jan.</strong></li>
+<li><strong>Mi go to ___ .</strong> → <strong>Mi go to book shop.</strong> / <strong>Mi go to school.</strong></li>
+</ul>
+<h2 id="drills_1">Drills</h2>
+<h3 id="a-fill-in-the-missing-word">A. Fill in the missing word</h3>
+<p>Use <strong>one, plu, some, many, no, all,</strong> or <strong>every</strong>.</p>
+<ol>
+<li>Mi see ___ book on table.</li>
+<li>___ book be good.</li>
+<li>Mi have ___ time today.</li>
+<li>Mi have ___ friend in city.</li>
+<li>Mi want ___ water.</li>
+<li>Mi read book ___ day.</li>
+</ol>
+<h3 id="b-translate-into-easy-english_1">B. Translate into Easy English</h3>
+<ol>
+<li>The books are on the table.</li>
+<li>I have two sisters.</li>
+<li>This is Jan's book.</li>
+<li>There is no water in the bottle.</li>
+<li>Whose book is this?</li>
+<li>I have no money.</li>
+<li>The hospital is near the school.</li>
+</ol>
+<h3 id="c-correct-the-mistake_1">C. Correct the mistake</h3>
+<ol>
+<li><em>Mi have two books.</em></li>
+<li><em>The book is on table.</em></li>
+<li><em>This is Jan's book.</em></li>
+<li><em>There is no water in bottle.</em></li>
+</ol>
+<h3 id="d-write_1">D. Write</h3>
+<ol>
+<li>List five things in your bag. Use <strong>Mi have ...</strong>.</li>
+<li>Describe your family in three sentences.</li>
+<li>Write two sentences with <strong>there be</strong> and <strong>there no be</strong>.</li>
+</ol>
+<p>Check your answers in the Answer Key. Read the corrected sentences aloud.</p>
+<hr />
+<h1 id="lesson-3-time-particles-bin-now-wil">Lesson 3. Time particles: <code>bin</code>, <code>now</code>, <code>wil</code></h1>
+<p><strong>Goal:</strong> Move any sentence to the past, present, or future by adding one small word — without changing the verb.</p>
+<h2 id="31-three-particles-one-slot">3.1 Three particles, one slot</h2>
+<table>
+<thead>
+<tr>
+<th>Particle</th>
+<th>Time</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>bin</strong></td>
+<td>past</td>
+<td>always used for past-time statements</td>
+</tr>
+<tr>
+<td><strong>now</strong></td>
+<td>present</td>
+<td>optional; present is the default</td>
+</tr>
+<tr>
+<td><strong>wil</strong></td>
+<td>future</td>
+<td>always used for future-time statements</td>
+</tr>
+</tbody>
+</table>
+<p>The time particle goes after the subject and before the verb group:</p>
+<pre><code class="language-te">Mi bin go to school.
+Mi now go to school.
+Mi wil go to school.
+</code></pre>
+<p><em>I went to school. / I go to school now. / I will go to school.</em></p>
+<p>The verb <strong>go</strong> is the same in all three sentences. The time particle does the work.</p>
+<h2 id="32-present-is-the-default">3.2 Present is the default</h2>
+<p>Present does not need a particle. You add <strong>now</strong> only when you want to point at the present moment or contrast it with another time:</p>
+<pre><code class="language-te">Mi be happy.
+Mi go to school every day.
+Mi see hi.
+Mi like this book.
+</code></pre>
+<p><em>I am happy. / I go to school every day. / I see him. / I like this book.</em></p>
+<pre><code class="language-te">Mi now be happy.
+Mi now be at home.
+Mi now see hi.
+</code></pre>
+<p><em>I am happy now. / I am at home now. / I see him now.</em></p>
+<h2 id="33-time-with-be">3.3 Time with <code>be</code></h2>
+<p><strong>Be</strong> is a verb. It takes time particles like any other verb.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Easy English</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>present</td>
+<td><strong>Mi be tired.</strong></td>
+<td>I am tired.</td>
+</tr>
+<tr>
+<td>present, marked</td>
+<td><strong>Mi now be tired.</strong></td>
+<td>I am tired now.</td>
+</tr>
+<tr>
+<td>past</td>
+<td><strong>Mi bin be tired.</strong></td>
+<td>I was tired.</td>
+</tr>
+<tr>
+<td>future</td>
+<td><strong>Mi wil be tired.</strong></td>
+<td>I will be tired.</td>
+</tr>
+</tbody>
+</table>
+<p>More examples:</p>
+<pre><code class="language-te">Mi bin be at home yesterday.
+Mi wil be at school tomorrow.
+Shi bin be sick last week.
+Dem bin be happy.
+There wil be rain tomorrow.
+</code></pre>
+<p><em>I was at home yesterday. / I will be at school tomorrow. / She was sick last week. / They were happy. / There will be rain tomorrow.</em></p>
+<p>No <em>was</em>, <em>were</em>, <em>am</em>, <em>is</em>, <em>are</em>. Just <strong>be</strong>, with time in front.</p>
+<h2 id="34-time-with-action-verbs">3.4 Time with action verbs</h2>
+<pre><code class="language-te">Mi bin eat rice.
+Mi wil eat rice.
+Shi bin see hi.
+Hi wil see shi.
+Wi bin work at school.
+Dem wil work at home.
+</code></pre>
+<p><em>I ate rice. / I will eat rice. / She saw him. / He will see her. / We worked at the school. / They will work at home.</em></p>
+<p>The past form of <strong>go</strong> is not <em>went</em>; it is <strong>bin go</strong>. The future of <strong>see</strong> is not <em>will see</em> with a changed verb; it is <strong>wil see</strong>.</p>
+<h2 id="35-time-words-the-details">3.5 Time words: the details</h2>
+<p>Time particles show the grammar of time. Time words add detail.</p>
+<table>
+<thead>
+<tr>
+<th>Easy English</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>today</strong></td>
+<td>today</td>
+</tr>
+<tr>
+<td><strong>yesterday</strong></td>
+<td>yesterday</td>
+</tr>
+<tr>
+<td><strong>tomorrow</strong></td>
+<td>tomorrow</td>
+</tr>
+<tr>
+<td><strong>morning</strong></td>
+<td>morning</td>
+</tr>
+<tr>
+<td><strong>afternoon</strong></td>
+<td>afternoon</td>
+</tr>
+<tr>
+<td><strong>evening</strong></td>
+<td>evening</td>
+</tr>
+<tr>
+<td><strong>night</strong></td>
+<td>night</td>
+</tr>
+<tr>
+<td><strong>day</strong></td>
+<td>day</td>
+</tr>
+<tr>
+<td><strong>week</strong></td>
+<td>week</td>
+</tr>
+<tr>
+<td><strong>month</strong></td>
+<td>month</td>
+</tr>
+<tr>
+<td><strong>year</strong></td>
+<td>year</td>
+</tr>
+<tr>
+<td><strong>hour</strong></td>
+<td>hour</td>
+</tr>
+<tr>
+<td><strong>minute</strong></td>
+<td>minute</td>
+</tr>
+<tr>
+<td><strong>second</strong></td>
+<td>second</td>
+</tr>
+<tr>
+<td><strong>early</strong></td>
+<td>early</td>
+</tr>
+<tr>
+<td><strong>late</strong></td>
+<td>late</td>
+</tr>
+<tr>
+<td><strong>soon</strong></td>
+<td>soon</td>
+</tr>
+<tr>
+<td><strong>later</strong></td>
+<td>later</td>
+</tr>
+<tr>
+<td><strong>then</strong></td>
+<td>then</td>
+</tr>
+<tr>
+<td><strong>again</strong></td>
+<td>again</td>
+</tr>
+<tr>
+<td><strong>always</strong></td>
+<td>always</td>
+</tr>
+<tr>
+<td><strong>never</strong></td>
+<td>never</td>
+</tr>
+<tr>
+<td><strong>past</strong></td>
+<td>the past</td>
+</tr>
+<tr>
+<td><strong>future</strong></td>
+<td>the future</td>
+</tr>
+<tr>
+<td><strong>ago</strong></td>
+<td>ago</td>
+</tr>
+</tbody>
+</table>
+<p>Time words can go at the end or at the front:</p>
+<pre><code class="language-te">Mi bin go to market yesterday.
+Yesterday mi bin go to market.
+Mi wil see yu tomorrow.
+Tomorrow mi wil see yu.
+Shi bin be sick last week.
+Hi wil come next month.
+Wi bin meet two day ago.
+Dem wil arrive in three hour.
+</code></pre>
+<p><em>I went to the market yesterday. / Yesterday I went to the market. / I will see you tomorrow. / Tomorrow I will see you. / She was sick last week. / He will come next month. / We met two days ago. / They will arrive in three hours.</em></p>
+<p>Notice: <strong>two day ago</strong>, <strong>three hour</strong>, <strong>last week</strong>, <strong>next month</strong>. No plural endings.</p>
+<h3 id="past-and-future-need-the-particle-even-with-a-time-word">Past and future need the particle even with a time word</h3>
+<p>Say <strong>Mi bin go yesterday</strong>, not <em>Mi go yesterday</em>. Say <strong>Mi wil go tomorrow</strong>, not <em>Mi go tomorrow</em>. The time word is a detail; the particle is the grammar.</p>
+<pre><code class="language-te">Mi bin go yesterday.
+Mi wil go tomorrow.
+</code></pre>
+<p><em>I went yesterday. / I will go tomorrow.</em></p>
+<h2 id="36-now-particle-or-time-word">3.6 <code>now</code>: particle or time word</h2>
+<p>Both of these are correct:</p>
+<pre><code class="language-te">Mi now be at home.
+Mi be at home now.
+</code></pre>
+<p><em>I am at home now.</em></p>
+<p>The first uses <strong>now</strong> as the present particle in the verb group. The second uses <strong>now</strong> as a time word at the end. Present does not need either, but <strong>now</strong> is useful when you want to be explicit.</p>
+<h2 id="37-a-past-habit">3.7 A past habit</h2>
+<p>English uses <em>used to</em> for past habits. Easy English uses <strong>bin</strong> plus a repeated-time phrase:</p>
+<pre><code class="language-te">Mi bin go to school every day when mi bin be child.
+Mi bin play there every day.
+Mi bin always see hi at school.
+</code></pre>
+<p><em>I went to school every day when I was a child. / I used to play there every day. / I always saw him at school.</em></p>
+<h2 id="38-patterns-to-say-aloud">3.8 Patterns to say aloud</h2>
+<ul>
+<li><strong>Mi bin ___ yesterday.</strong> → <strong>Mi bin go to market yesterday.</strong> / <strong>Mi bin be tired yesterday.</strong></li>
+<li><strong>Mi wil ___ tomorrow.</strong> → <strong>Mi wil see yu tomorrow.</strong> / <strong>Mi wil be at home tomorrow.</strong></li>
+<li><strong>Mi now ___ .</strong> → <strong>Mi now be ready.</strong> / <strong>Mi now be at school.</strong></li>
+<li><strong>___ bin be ___ last week.</strong> → <strong>Shi bin be sick last week.</strong></li>
+<li><strong>There wil be ___ tomorrow.</strong> → <strong>There wil be rain tomorrow.</strong></li>
+</ul>
+<h2 id="drills_2">Drills</h2>
+<h3 id="a-fill-in-bin-now-or-wil">A. Fill in <code>bin</code>, <code>now</code>, or <code>wil</code></h3>
+<ol>
+<li>Mi ___ go to market yesterday.</li>
+<li>Mi ___ go tomorrow.</li>
+<li>Mi ___ be at home.</li>
+<li>Wi ___ see yu next week.</li>
+<li>Hi ___ be at school yesterday.</li>
+<li>Shi ___ be happy.</li>
+</ol>
+<h3 id="b-translate-into-easy-english_2">B. Translate into Easy English</h3>
+<ol>
+<li>I was tired yesterday.</li>
+<li>She will come tomorrow.</li>
+<li>We are at home now.</li>
+<li>They went to the market.</li>
+<li>There will be rain tomorrow.</li>
+<li>I see him every day.</li>
+<li>She was sick last week.</li>
+</ol>
+<h3 id="c-correct-the-mistake_2">C. Correct the mistake</h3>
+<ol>
+<li><em>Mi go yesterday.</em></li>
+<li><em>Hi wil went tomorrow.</em></li>
+<li><em>Shi bin is happy last week.</em></li>
+<li><em>Wi bin are at home yesterday.</em></li>
+</ol>
+<h3 id="d-write_2">D. Write</h3>
+<p>Write three sentences: one about yesterday, one about now, and one about tomorrow. Use <strong>bin</strong>, <strong>now</strong>, and <strong>wil</strong> at least once each.</p>
+<p>Check your answers in the Answer Key.</p>
+<hr />
+<h1 id="lesson-4-negation-and-yesno-questions">Lesson 4. Negation and yes/no questions</h1>
+<p><strong>Goal:</strong> Say what is not true, what never happens, and ask questions that can be answered with yes or no — with no <em>do/does/did</em> and no inversion.</p>
+<h2 id="41-negation-no-before-the-verb-group">4.1 Negation: <code>no</code> before the verb group</h2>
+<p>The negative word is <strong>no</strong>. It goes after time and before the verb group:</p>
+<blockquote>
+<p><strong>Subject — Time — no — (rest of verb group)</strong></p>
+</blockquote>
+<pre><code class="language-te">Mi no go.
+Mi bin no go.
+Mi wil no go.
+Mi no be happy.
+Mi bin no be happy.
+Mi wil no be happy.
+Mi no like coffee.
+Mi bin no see hi.
+</code></pre>
+<p><em>I don't go. / I didn't go. / I won't go. / I am not happy. / I was not happy. / I will not be happy. / I don't like coffee. / I didn't see him.</em></p>
+<p>Notice the order with time: <strong>bin no</strong>, <strong>wil no</strong> — not <em>no bin</em> or <em>no wil</em>. Time always comes first.</p>
+<pre><code class="language-te">Mi bin no go.      ✓
+Mi no bin go.      ✗
+</code></pre>
+<h2 id="42-never">4.2 <code>never</code></h2>
+<p><strong>Never</strong> replaces <strong>no</strong> in the negative slot:</p>
+<pre><code class="language-te">Mi never go there.
+Mi bin never go there.
+Mi wil never go there.
+Mi never be happy.
+Mi bin never be happy.
+</code></pre>
+<p><em>I never go there. / I never went there. / I will never go there. / I am never happy. / I was never happy.</em></p>
+<p>Do not use <strong>no</strong> and <strong>never</strong> together: not <em>Mi no never go</em>. Say <strong>Mi never go</strong>.</p>
+<h2 id="43-negative-imperatives">4.3 Negative imperatives</h2>
+<p>A negative command starts with <strong>no</strong> and has no subject:</p>
+<pre><code class="language-te">No go.
+No talk.
+No be afraid.
+Please no go.
+Please no talk.
+</code></pre>
+<p><em>Don't go. / Don't talk. / Don't be afraid. / Please don't go. / Please don't talk.</em></p>
+<p>Do not confuse this with a statement. <strong>Yu no go</strong> means “You don't go” or “You are not going.” <strong>No go</strong> means “Don't go.”</p>
+<h2 id="44-negative-nouns-any-or-no">4.4 Negative nouns: <code>any</code> or <code>no</code></h2>
+<p>There are two ways to make a negative sentence with a thing or person:</p>
+<ol>
+<li>
+<p>Negative verb + <strong>any</strong>:
+   <code>te
+   Mi no see any person.
+   Mi no have any money.
+   Mi no go any place.</code>
+   <em>I don't see anyone. / I don't have any money. / I don't go anywhere.</em></p>
+</li>
+<li>
+<p><strong>No</strong> before the noun, with a positive verb:
+   <code>te
+   Mi see no person.
+   Mi have no money.
+   Mi go no place.</code>
+   <em>I see nobody. / I have no money. / I go nowhere.</em></p>
+</li>
+</ol>
+<p>Choose one pattern per clause. Do not say <em>Mi no see no person</em>; that is a double negative. Say <strong>Mi no see any person</strong> or <strong>Mi see no person</strong>.</p>
+<p>More examples:</p>
+<pre><code class="language-te">No person bin come.
+No thing bin happen.
+Mi no have any time today.
+Mi no go any place today.
+</code></pre>
+<p><em>Nobody came. / Nothing happened. / I don't have any time today. / I don't go anywhere today.</em></p>
+<h2 id="45-yesno-questions-statement-order-plus">4.5 Yes/no questions: statement order plus <code>?</code></h2>
+<p>A yes/no question uses the same word order as a statement. In writing, add a question mark. In speech, use rising intonation.</p>
+<pre><code class="language-te">Yu be happy?
+Yu bin go to school?
+Yu wil come tomorrow?
+Yu like coffee?
+Yu have book?
+Yu no have time?
+</code></pre>
+<p><em>Are you happy? / Did you go to school? / Will you come tomorrow? / Do you like coffee? / Do you have a book? / Don't you have time?</em></p>
+<p>No <em>do</em>, no <em>does</em>, no <em>did</em>. No inversion.</p>
+<h3 id="negative-questions">Negative questions</h3>
+<p>Put <strong>no</strong> in its normal place after time:</p>
+<pre><code class="language-te">Yu no like coffee?
+Yu bin no go?
+Yu wil no come?
+Yu no can swim?
+Yu no be happy?
+</code></pre>
+<p><em>Don't you like coffee? / Didn't you go? / Won't you come? / Can't you swim? / Aren't you happy?</em></p>
+<h3 id="short-answers">Short answers</h3>
+<p>For a <strong>be</strong> question, answer with <strong>be</strong>:</p>
+<pre><code class="language-te">Yu be happy?
+Yes, mi be.
+No, mi no be.
+</code></pre>
+<p>For an action question, repeat the verb with time and negation:</p>
+<pre><code class="language-te">Yu bin go?
+Yes, mi bin go.
+No, mi bin no go.
+</code></pre>
+<p>For a modal question, repeat the modal:</p>
+<pre><code class="language-te">Yu can swim?
+Yes, mi can.
+No, mi no can.
+</code></pre>
+<h3 id="right-the-universal-tag"><code>right?</code>: the universal tag</h3>
+<p>English tag questions change with the verb: <em>isn't it, didn't you, won't they</em>. Easy English has one tag: <strong>right?</strong></p>
+<pre><code class="language-te">Yu bin go, right?
+Yu be happy, right?
+Shi can swim, right?
+Dem wil come tomorrow, right?
+</code></pre>
+<p><em>You went, right? / You are happy, right? / She can swim, right? / They will come tomorrow, right?</em></p>
+<h2 id="46-patterns-to-say-aloud">4.6 Patterns to say aloud</h2>
+<ul>
+<li><strong>Mi no ___ .</strong> → <strong>Mi no go.</strong> / <strong>Mi no like coffee.</strong> / <strong>Mi no have time.</strong></li>
+<li><strong>Mi bin no ___ .</strong> → <strong>Mi bin no go.</strong> / <strong>Mi bin no see hi.</strong></li>
+<li><strong>Mi wil no ___ .</strong> → <strong>Mi wil no go.</strong> / <strong>Mi wil no be late.</strong></li>
+<li><strong>Yu ___ ?</strong> → <strong>Yu bin go?</strong> / <strong>Yu be happy?</strong> / <strong>Yu have book?</strong></li>
+<li><strong>___, right?</strong> → <strong>Yu bin go, right?</strong> / <strong>This be yu book, right?</strong></li>
+<li><strong>No ___!</strong> → <strong>No go!</strong> / <strong>No talk!</strong> / <strong>No be afraid!</strong></li>
+</ul>
+<h2 id="drills_3">Drills</h2>
+<h3 id="a-fill-in-no-or-never">A. Fill in <code>no</code> or <code>never</code></h3>
+<ol>
+<li>Mi ___ like coffee.</li>
+<li>Hi ___ go there.</li>
+<li>Mi bin ___ see hi yesterday.</li>
+<li>Yu wil ___ be late.</li>
+<li>Shi ___ be at home now.</li>
+<li>Dem ___ eat meat.</li>
+</ol>
+<h3 id="b-translate-into-easy-english_3">B. Translate into Easy English</h3>
+<ol>
+<li>I don't have time.</li>
+<li>She didn't go.</li>
+<li>We will not be late.</li>
+<li>Did you see him?</li>
+<li>Are you happy?</li>
+<li>Nobody came.</li>
+<li>Don't talk!</li>
+<li>You went, right?</li>
+</ol>
+<h3 id="c-correct-the-mistake_3">C. Correct the mistake</h3>
+<ol>
+<li><em>Mi no bin go.</em></li>
+<li><em>Yu bin go? Yes, mi bin.</em></li>
+<li><em>Mi no see no person.</em></li>
+<li><em>Do yu like coffee?</em></li>
+</ol>
+<h3 id="d-write_3">D. Write</h3>
+<ol>
+<li>Write three yes/no questions.</li>
+<li>Write two negative sentences about today, using <strong>no</strong> and <strong>never</strong>.</li>
+</ol>
+<p>Check your answers in the Answer Key.</p>
+<hr />
+<h1 id="lesson-5-the-verb-group-modals-and-verb-chains">Lesson 5. The verb group, modals, and verb chains</h1>
+<p><strong>Goal:</strong> Tell the difference between <code>be</code> and <code>de</code>, use <code>can</code>, <code>must</code>, and <code>should</code>, put two verbs together without <code>to</code>, and use the active voice.</p>
+<h2 id="51-be-links-de-marks-ongoing-action">5.1 <code>be</code> links; <code>de</code> marks ongoing action</h2>
+<p>This is the most important pair in Easy English:</p>
+<ul>
+<li><strong>be</strong> links a subject to a noun, adjective, or place.</li>
+<li><strong>de</strong> goes before an action verb to show an action in progress.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Easy English</th>
+<th>Meaning</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mi be happy.</strong></td>
+<td>I am happy.</td>
+<td>state → <strong>be</strong></td>
+</tr>
+<tr>
+<td><strong>Mi de read.</strong></td>
+<td>I am reading.</td>
+<td>action in progress → <strong>de</strong></td>
+</tr>
+<tr>
+<td><strong>Mi be person that teach.</strong></td>
+<td>I am a teacher.</td>
+<td>role → <strong>be</strong></td>
+</tr>
+<tr>
+<td><strong>Mi de teach.</strong></td>
+<td>I am teaching.</td>
+<td>action in progress → <strong>de</strong></td>
+</tr>
+<tr>
+<td><strong>Mi be work person.</strong></td>
+<td>I am a worker.</td>
+<td>role → <strong>be</strong></td>
+</tr>
+<tr>
+<td><strong>Mi de work.</strong></td>
+<td>I am working.</td>
+<td>action in progress → <strong>de</strong></td>
+</tr>
+<tr>
+<td><strong>Mi be at school.</strong></td>
+<td>I am at school.</td>
+<td>place → <strong>be</strong></td>
+</tr>
+<tr>
+<td><strong>Mi de study.</strong></td>
+<td>I am studying.</td>
+<td>action in progress → <strong>de</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Never say <em>Mi de happy</em> or <em>Mi be read</em>. Say <strong>Mi be happy</strong> and <strong>Mi de read</strong>.</p>
+<pre><code class="language-te">Mi be tired.
+Mi de read book.
+Shi be health person.
+Shi de cook food.
+Dem be at home.
+Dem de talk about work.
+</code></pre>
+<p><em>I am tired. / I am reading a book. / She is a doctor / health worker. / She is cooking food. / They are at home. / They are talking about work.</em></p>
+<p><strong>De</strong> is only for actions. State verbs such as <strong>be</strong>, <strong>know</strong>, <strong>like</strong>, <strong>love</strong>, <strong>hate</strong>, <strong>want</strong>, <strong>need</strong>, and <strong>have</strong> do not take <strong>de</strong>:</p>
+<pre><code class="language-te">Mi know hi.
+Mi like this book.
+Mi want water.
+Mi have book.
+</code></pre>
+<p><em>I know him. / I like this book. / I want water. / I have a book.</em></p>
+<h2 id="52-dun-completed-action">5.2 <code>dun</code>: completed action</h2>
+<p><strong>Don</strong> presents an action as completed or perfect:</p>
+<pre><code class="language-te">Mi dun eat.
+Shi dun finish work.
+Wi dun see hi.
+Dem dun buy book.
+</code></pre>
+<p><em>I have eaten. / She has finished work. / We have seen him. / They have bought the book.</em></p>
+<p><strong>Don</strong> is not time. It can combine with time particles:</p>
+<pre><code class="language-te">Mi dun eat.
+Mi bin dun eat.
+Mi wil dun eat.
+</code></pre>
+<p><em>I have eaten. / I had eaten. / I will have eaten.</em></p>
+<p>You will practice the full time-aspect system in Lesson 6. For now, remember: <strong>dun</strong> = completed, <strong>de</strong> = ongoing.</p>
+<h2 id="53-modals-can-must-should">5.3 Modals: <code>can</code>, <code>must</code>, <code>should</code></h2>
+<p>Easy English has three modal words. They never change form and go before the verb.</p>
+<h3 id="can-ability-possibility-permission"><code>can</code>: ability, possibility, permission</h3>
+<pre><code class="language-te">Mi can swim.
+Shi can talk English.
+Wi can go now.
+Yu can have this book.
+Yu can help mi?
+</code></pre>
+<p><em>I can swim. / She can speak English. / We can go now. / You can have this book. / Can you help me?</em></p>
+<p>Notice the question: <strong>Yu can help mi?</strong> — statement order plus a question mark. No inversion.</p>
+<p>Past and future ability use time particles:</p>
+<pre><code class="language-te">Mi bin can swim when mi bin be young.
+Mi bin no can go.
+Mi wil can go tomorrow.
+</code></pre>
+<p><em>I could swim when I was young. / I could not go. / I will be able to go tomorrow.</em></p>
+<h3 id="must-obligation-and-necessity"><code>must</code>: obligation and necessity</h3>
+<pre><code class="language-te">Yu must go now.
+Mi must work today.
+Wi must help dem.
+</code></pre>
+<p><em>You must go now. / I must work today. / We must help them.</em></p>
+<p>Be careful with the negative:</p>
+<pre><code class="language-te">Yu no must go.
+Yu no need go.
+</code></pre>
+<p><em>You must not go (you are not allowed to go). / You don't have to go (it is not necessary).</em></p>
+<ul>
+<li><strong>no must</strong> = must not, not allowed;</li>
+<li><strong>no need</strong> = don't have to, not necessary.</li>
+</ul>
+<p>Past and future:</p>
+<pre><code class="language-te">Mi bin must go.
+Mi wil must go.
+Mi bin no must go.
+Mi bin no need go.
+</code></pre>
+<p><em>I had to go. / I will have to go. / I was not allowed to go. / I did not have to go.</em></p>
+<h3 id="should-advice-and-expectation"><code>should</code>: advice and expectation</h3>
+<pre><code class="language-te">Yu should rest.
+Shi should study more.
+Dem no should go now.
+Mi should de sleep.
+</code></pre>
+<p><em>You should rest. / She should study more. / They should not go now. / I should be sleeping.</em></p>
+<p>Past advice uses <strong>bin</strong> before <strong>should</strong>:</p>
+<pre><code class="language-te">Mi bin should study.
+Mi bin no should go.
+Shi bin should be at home.
+</code></pre>
+<p><em>I should have studied. / I should not have gone. / She should have been at home / She was supposed to be at home.</em></p>
+<p>For future advice, use a future time word with <strong>should</strong>. Do not say <em>wil should</em>:</p>
+<pre><code class="language-te">Tomorrow yu should go to health person.
+</code></pre>
+<p><em>Tomorrow you should go to the doctor.</em></p>
+<h2 id="54-verb-chains-no-to">5.4 Verb chains: no <code>to</code></h2>
+<p>When one verb takes another verb, the second verb follows directly. There is no <strong>to</strong>.</p>
+<pre><code class="language-te">Mi want go home.
+Shi need eat.
+Hi like read book.
+Wi love dance.
+Dem hate wash plate.
+Mi hope see yu.
+</code></pre>
+<p><em>I want to go home. / She needs to eat. / He likes reading books. / We love to dance. / They hate washing plates. / I hope to see you.</em></p>
+<p>More chains:</p>
+<pre><code class="language-te">Mi try open door.
+Shi start cook food.
+Dem stop talk.
+Mi finish write letter.
+Wi keep work.
+</code></pre>
+<p><em>I try to open the door. / She starts cooking food. / They stop talking. / I finish writing the letter. / We keep working.</em></p>
+<p>With <strong>help</strong>, <strong>let</strong>, <strong>make</strong>, <strong>ask</strong>, and <strong>tell</strong>, put the person before the second verb:</p>
+<pre><code class="language-te">Mi help hi clean house.
+Shi let mi go.
+Dem make wi wait.
+Mi ask hi come.
+Mi tell hi go.
+Mi tell hi no go.
+</code></pre>
+<p><em>I help him clean the house. / She lets me go. / They make us wait. / I ask him to come. / I tell him to go. / I tell him not to go.</em></p>
+<p>The negative <strong>no</strong> goes before the second verb: <strong>Mi tell hi no go</strong>.</p>
+<h2 id="55-no-passive-voice">5.5 No passive voice</h2>
+<p>Easy English has no passive in the core. Use the active voice. If the actor is unknown, use <strong>some person</strong>, <strong>person</strong>, <strong>dem</strong>, <strong>wi</strong>, or <strong>yu</strong>.</p>
+<pre><code class="language-te">Jan bin write this book.
+One child bin break window.
+Some person bin take mi bag.
+Person talk English here.
+Dem bin give hi gift.
+</code></pre>
+<p><em>This book was written by Jan. / The window was broken by a child. / My bag was taken. / English is spoken here. / He was given a gift.</em></p>
+<h2 id="56-imperatives">5.6 Imperatives</h2>
+<p>The imperative is the verb alone, with no subject. Negative imperatives start with <strong>no</strong>.</p>
+<pre><code class="language-te">Go home.
+Please sit.
+Be quiet.
+Open door.
+No go.
+No talk.
+No be afraid.
+Let mi see.
+Let wi go.
+Help mi, please.
+</code></pre>
+<p><em>Go home. / Please sit. / Be quiet. / Open the door. / Don't go. / Don't talk. / Don't be afraid. / Let me see. / Let's go. / Help me, please.</em></p>
+<p><strong>Let wi</strong> means “let us” or “let's.”</p>
+<h2 id="57-patterns-to-say-aloud">5.7 Patterns to say aloud</h2>
+<ul>
+<li><strong>Mi be ___ .</strong> → <strong>Mi be tired.</strong> / <strong>Mi be at home.</strong> / <strong>Mi be person that teach.</strong></li>
+<li><strong>Mi de ___ .</strong> → <strong>Mi de read.</strong> / <strong>Mi de work.</strong> / <strong>Mi de cook food.</strong></li>
+<li><strong>Mi can ___ .</strong> → <strong>Mi can swim.</strong> / <strong>Mi can help yu.</strong></li>
+<li><strong>Yu must ___ .</strong> → <strong>Yu must go.</strong> / <strong>Yu must rest.</strong></li>
+<li><strong>Yu no need ___ .</strong> → <strong>Yu no need go.</strong></li>
+<li><strong>Mi want ___ .</strong> → <strong>Mi want go home.</strong> / <strong>Mi want eat.</strong></li>
+<li><strong>Mi tell hi no ___ .</strong> → <strong>Mi tell hi no go.</strong></li>
+</ul>
+<h2 id="drills_4">Drills</h2>
+<h3 id="a-choose-be-or-de">A. Choose <code>be</code> or <code>de</code></h3>
+<ol>
+<li>Mi ___ tired.</li>
+<li>Shi ___ cook food.</li>
+<li>Hi ___ health person.</li>
+<li>Wi ___ work now.</li>
+<li>Dem ___ ready.</li>
+<li>Mi ___ teach.</li>
+</ol>
+<h3 id="b-fill-in-can-must-should-or-need">B. Fill in <code>can</code>, <code>must</code>, <code>should</code>, or <code>need</code></h3>
+<ol>
+<li>You must go now. → Yu ___ go now.</li>
+<li>You should rest. → Yu ___ rest.</li>
+<li>I can swim. → Mi ___ swim.</li>
+<li>You don't have to go. → Yu no ___ go.</li>
+<li>They are able to help us. → Dem ___ help wi.</li>
+<li>I could swim when I was young. → Mi bin ___ swim when mi bin be young.</li>
+</ol>
+<h3 id="c-translate-into-easy-english">C. Translate into Easy English</h3>
+<ol>
+<li>I am reading.</li>
+<li>She is a teacher.</li>
+<li>I want to go home.</li>
+<li>You must not go.</li>
+<li>You don't have to go.</li>
+<li>I could not swim.</li>
+<li>He tells me not to go.</li>
+<li>I should have studied.</li>
+<li>I am not teaching; I am a teacher.</li>
+</ol>
+<h3 id="d-correct-the-mistake">D. Correct the mistake</h3>
+<ol>
+<li><em>Mi be read.</em></li>
+<li><em>Mi de happy.</em></li>
+<li><em>Mi want to go.</em></li>
+<li><em>Can yu help mi?</em></li>
+<li><em>Yu must no go.</em></li>
+</ol>
+<h3 id="e-write">E. Write</h3>
+<p>Describe what you are doing now and what you must do today. Use <strong>de</strong>, <strong>be</strong>, and <strong>must</strong> at least once each.</p>
+<p>Check your answers in the Answer Key.</p>
+<hr />
+<h1 id="lesson-6-aspect-in-depth-dun-de-and-the-twelve-forms">Lesson 6. Aspect in depth: <code>dun</code>, <code>de</code>, and the twelve forms</h1>
+<p><strong>Goal:</strong> Use the full time-aspect system — simple, progressive, perfect, and perfect progressive in present, past, and future — without changing the verb.</p>
+<h2 id="61-two-aspects-two-views">6.1 Two aspects, two views</h2>
+<p><strong>Aspect</strong> is not time. It is the speaker’s view of an action.</p>
+<table>
+<thead>
+<tr>
+<th>Particle</th>
+<th>View</th>
+<th>English feel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>dun</strong></td>
+<td>completed, perfect, already done</td>
+<td><em>have done, had done</em></td>
+</tr>
+<tr>
+<td><strong>de</strong></td>
+<td>ongoing, in progress</td>
+<td><em>be doing, was doing</em></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Say <code>dun</code> like English <em>done</em> (/dʌn/).</strong> It is one short syllable. The spelling <strong>dun</strong> is deliberate: it sounds like <em>done</em> and is visibly a particle, not the English past participle.</p>
+<p>They go after time and negation, before the verb:</p>
+<blockquote>
+<p><strong>Subject — Time — no — Modal — dun — de — Verb/Predicate</strong></p>
+</blockquote>
+<p>For now, no modal in the same group. Use <strong>dun</strong> and <strong>de</strong> with time particles.</p>
+<pre><code class="language-te">Mi dun read book.
+Mi bin dun read book.
+Mi wil dun read book.
+Mi de read book.
+Mi bin de read book.
+Mi wil de read book.
+Mi dun de read book.
+Mi bin dun de read book.
+Mi wil dun de read book.
+</code></pre>
+<p><em>I have read the book. / I had read the book. / I will have read the book. / I am reading the book. / I was reading the book. / I will be reading the book. / I have been reading the book. / I had been reading the book. / I will have been reading the book.</em></p>
+<h2 id="62-the-twelve-forms-of-work">6.2 The twelve forms of <code>work</code></h2>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Simple</th>
+<th>Progressive</th>
+<th>Perfect</th>
+<th>Perfect progressive</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>present</td>
+<td><strong>Mi work.</strong></td>
+<td><strong>Mi de work.</strong></td>
+<td><strong>Mi dun work.</strong></td>
+<td><strong>Mi dun de work.</strong></td>
+</tr>
+<tr>
+<td>past</td>
+<td><strong>Mi bin work.</strong></td>
+<td><strong>Mi bin de work.</strong></td>
+<td><strong>Mi bin dun work.</strong></td>
+<td><strong>Mi bin dun de work.</strong></td>
+</tr>
+<tr>
+<td>future</td>
+<td><strong>Mi wil work.</strong></td>
+<td><strong>Mi wil de work.</strong></td>
+<td><strong>Mi wil dun work.</strong></td>
+<td><strong>Mi wil dun de work.</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>I work / I am working / I have worked / I have been working.</em>
+<em>I worked / I was working / I had worked / I had been working.</em>
+<em>I will work / I will be working / I will have worked / I will have been working.</em></p>
+<p>Add <strong>now</strong> to any present form when you want to point at the present moment:</p>
+<pre><code class="language-te">Mi now work.
+Mi now de work.
+Mi now dun work.
+Mi now dun de work.
+</code></pre>
+<p><em>I work now. / I am working now. / I have now worked. / I have now been working.</em></p>
+<h2 id="63-dun-de-perfect-progressive">6.3 <code>dun de</code>: perfect progressive</h2>
+<p><strong>Don de</strong> shows an action that started earlier and is still ongoing at the time in view.</p>
+<pre><code class="language-te">Shi dun de work here for two year.
+Wi bin dun de wait for one hour when bus bin arrive.
+Dem wil dun de travel for three day.
+</code></pre>
+<p><em>She has been working here for two years. / We had been waiting for an hour when the bus arrived. / They will have been traveling for three days.</em></p>
+<h2 id="64-be-and-aspect">6.4 <code>be</code> and aspect</h2>
+<p><strong>Be</strong> is a state verb. It does not take <strong>de</strong>. It does take <strong>dun</strong> for a perfect state:</p>
+<pre><code class="language-te">Mi be sick.
+Mi dun be sick.
+Mi bin be sick.
+Mi bin dun be sick.
+Mi wil be sick.
+Mi wil dun be sick.
+</code></pre>
+<p><em>I am sick. / I have been sick. / I was sick. / I had been sick. / I will be sick. / I will have been sick.</em></p>
+<p>Never say <em>Mi de be sick</em>. Say <strong>Mi be sick</strong> or <strong>Mi dun be sick</strong>.</p>
+<h2 id="65-bin-dun-and-bin-dun">6.5 <code>bin</code>, <code>dun</code>, and <code>bin dun</code></h2>
+<table>
+<thead>
+<tr>
+<th>Easy English</th>
+<th>Meaning</th>
+<th>View</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mi bin read book.</strong></td>
+<td>I read a book.</td>
+<td>past time</td>
+</tr>
+<tr>
+<td><strong>Mi dun read book.</strong></td>
+<td>I have read the book.</td>
+<td>completed, seen from now</td>
+</tr>
+<tr>
+<td><strong>Mi bin dun read book.</strong></td>
+<td>I had read the book.</td>
+<td>completed before a past point</td>
+</tr>
+<tr>
+<td><strong>Mi de read book.</strong></td>
+<td>I am reading a book.</td>
+<td>ongoing now</td>
+</tr>
+<tr>
+<td><strong>Mi bin de read book.</strong></td>
+<td>I was reading a book.</td>
+<td>ongoing in the past</td>
+</tr>
+<tr>
+<td><strong>Mi dun de read book.</strong></td>
+<td>I have been reading a book.</td>
+<td>ongoing from past to now</td>
+</tr>
+</tbody>
+</table>
+<p>Use <strong>bin</strong> for a plain past event. Use <strong>dun</strong> when completion is the point. Use <strong>bin dun</strong> when the completion happened before another past point.</p>
+<h2 id="66-negation-and-questions-with-aspect">6.6 Negation and questions with aspect</h2>
+<p>Negation goes before <strong>dun</strong> and <strong>de</strong>:</p>
+<pre><code class="language-te">Mi no dun read.
+Mi bin no dun read.
+Mi wil no dun read.
+Mi no de read.
+Mi bin no de read.
+Mi wil no de read.
+</code></pre>
+<p><em>I have not read. / I had not read. / I will not have read. / I am not reading. / I was not reading. / I will not be reading.</em></p>
+<p>Questions keep statement order:</p>
+<pre><code class="language-te">Yu dun read?
+Yu bin dun read?
+Yu de read?
+Yu bin de read?
+Yu bin no dun de work?
+</code></pre>
+<p><em>Have you read? / Had you read? / Are you reading? / Were you reading? / Had you not been working?</em></p>
+<h2 id="67-state-verbs-do-not-take-de">6.7 State verbs do not take <code>de</code></h2>
+<p>Do not use <strong>de</strong> with states or mental verbs:</p>
+<pre><code class="language-te">Mi know hi.
+Mi like this book.
+Mi want water.
+Mi have book.
+Mi be tired.
+</code></pre>
+<p><em>I know him. / I like this book. / I want water. / I have a book. / I am tired.</em></p>
+<p>Use <strong>de</strong> with actions:</p>
+<pre><code class="language-te">Mi de read.
+Mi de work.
+Mi de cook food.
+Mi de talk to yu.
+</code></pre>
+<p><em>I am reading. / I am working. / I am cooking food. / I am talking to you.</em></p>
+<h2 id="68-patterns-to-say-aloud">6.8 Patterns to say aloud</h2>
+<ul>
+<li><strong>Mi dun ___ .</strong> → <strong>Mi dun eat.</strong> / <strong>Mi dun finish work.</strong></li>
+<li><strong>Mi bin dun ___ .</strong> → <strong>Mi bin dun eat.</strong> / <strong>Mi bin dun finish work.</strong></li>
+<li><strong>Mi wil dun ___ .</strong> → <strong>Mi wil dun eat.</strong> / <strong>Mi wil dun finish work.</strong></li>
+<li><strong>Mi dun de ___ .</strong> → <strong>Mi dun de read.</strong> / <strong>Mi dun de learn.</strong></li>
+<li><strong>Mi bin de ___ .</strong> → <strong>Mi bin de read.</strong> / <strong>Mi bin de cook food.</strong></li>
+<li><strong>Mi no dun ___ .</strong> → <strong>Mi no dun eat.</strong> / <strong>Mi no dun finish.</strong></li>
+<li><strong>Yu bin dun ___ ?</strong> → <strong>Yu bin dun eat?</strong> / <strong>Yu bin dun finish?</strong></li>
+</ul>
+<h2 id="drills_5">Drills</h2>
+<h3 id="a-write-the-form">A. Write the form</h3>
+<p>Write the Easy English for each meaning.</p>
+<ol>
+<li>I have eaten.</li>
+<li>I had eaten.</li>
+<li>I will have eaten.</li>
+<li>I have been reading.</li>
+<li>I had been reading.</li>
+<li>She has been working.</li>
+<li>They had not finished.</li>
+<li>Had you been working?</li>
+</ol>
+<h3 id="b-translate-into-easy-english_4">B. Translate into Easy English</h3>
+<ol>
+<li>I have not eaten.</li>
+<li>She has been sick for two days.</li>
+<li>We had already left.</li>
+<li>He had been sleeping for one hour when I arrived.</li>
+<li>Will you have finished by tomorrow?</li>
+</ol>
+<h3 id="c-correct-the-mistake_4">C. Correct the mistake</h3>
+<ol>
+<li><em>Mi bin have eat.</em> (Meant: I have eaten.)</li>
+<li><em>Mi de be sick.</em></li>
+<li><em>Mi dun no finish.</em></li>
+<li><em>Shi no bin de read.</em></li>
+</ol>
+<h3 id="d-write_4">D. Write</h3>
+<p>Write four sentences about your day using <strong>dun</strong>, <strong>de</strong>, <strong>dun de</strong>, and <strong>bin dun</strong> at least once each.</p>
+<p>Check your answers in the Answer Key.</p>
+<hr />
+<h1 id="lesson-7-question-words-and-information-questions">Lesson 7. Question words and information questions</h1>
+<p><strong>Goal:</strong> Ask who, what, where, when, why, how, and which — with statement order, no inversion, and no <code>do</code>.</p>
+<h2 id="71-question-words-first">7.1 Question words first</h2>
+<table>
+<thead>
+<tr>
+<th>Question word</th>
+<th>Asks about</th>
+<th>Example</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>who</strong></td>
+<td>person</td>
+<td><strong>Who bin go?</strong></td>
+<td>Who went?</td>
+</tr>
+<tr>
+<td><strong>what</strong></td>
+<td>thing</td>
+<td><strong>What yu want?</strong></td>
+<td>What do you want?</td>
+</tr>
+<tr>
+<td><strong>where</strong></td>
+<td>place</td>
+<td><strong>Where yu live?</strong></td>
+<td>Where do you live?</td>
+</tr>
+<tr>
+<td><strong>when</strong></td>
+<td>time</td>
+<td><strong>When yu wil come?</strong></td>
+<td>When will you come?</td>
+</tr>
+<tr>
+<td><strong>why</strong></td>
+<td>reason</td>
+<td><strong>Why yu no go?</strong></td>
+<td>Why don't you go?</td>
+</tr>
+<tr>
+<td><strong>how</strong></td>
+<td>manner or degree</td>
+<td><strong>How yu do it?</strong></td>
+<td>How do you do it?</td>
+</tr>
+<tr>
+<td><strong>which</strong></td>
+<td>choice</td>
+<td><strong>Which book yu want?</strong></td>
+<td>Which book do you want?</td>
+</tr>
+</tbody>
+</table>
+<p>Put the question word first. Then use the same order as a statement: subject, verb group, rest.</p>
+<pre><code class="language-te">Where yu live?
+When yu wil come?
+Why yu no go?
+How yu do it?
+Which book yu want?
+What yu want?
+</code></pre>
+<p><em>Where do you live? / When will you come? / Why don't you go? / How do you do it? / Which book do you want? / What do you want?</em></p>
+<p>No <em>do</em>, no <em>does</em>, no <em>did</em>. No inversion.</p>
+<h2 id="72-questions-with-be">7.2 Questions with <code>be</code></h2>
+<p>With <strong>be</strong>, keep the subject before <strong>be</strong>:</p>
+<pre><code class="language-te">What this be?
+Where yu be?
+Where yu bin be yesterday?
+Who yu friend be?
+What time it be?
+What day it be today?
+How old yu brother be?
+</code></pre>
+<p><em>What is this? / Where are you? / Where were you yesterday? / Who is your friend? / What time is it? / What day is it today? / How old is your brother?</em></p>
+<p>Do not say <em>What be this?</em> or <em>Where be yu?</em> Say <strong>What this be?</strong> and <strong>Where yu be?</strong></p>
+<h2 id="73-subject-questions-and-object-questions">7.3 Subject questions and object questions</h2>
+<p>When the question word is the subject, nothing moves:</p>
+<pre><code class="language-te">Who bin tell yu?
+What bin happen?
+Which book be new?
+</code></pre>
+<p><em>Who told you? / What happened? / Which book is new?</em></p>
+<p>When the question word is the object, it goes first, but the rest stays in statement order:</p>
+<pre><code class="language-te">Who yu bin see?
+What yu bin do?
+Which book yu want?
+Who yu bin talk to?
+What yu bin talk about?
+Where yu come from?
+Who this gift be for?
+</code></pre>
+<p><em>Who did you see? / What did you do? / Which book do you want? / Who did you talk to? / What did you talk about? / Where do you come from? / Who is this gift for?</em></p>
+<p>Prepositions stay at the end: <strong>to</strong>, <strong>about</strong>, <strong>from</strong>, <strong>for</strong>. That is natural in Easy English.</p>
+<h2 id="74-how-questions">7.4 <code>how</code> questions</h2>
+<p><strong>How</strong> asks about manner, degree, age, distance, and length:</p>
+<pre><code class="language-te">How yu go to school?
+How it work?
+How many person be in room?
+How old yu be?
+How far it be to market?
+How long yu bin wait?
+</code></pre>
+<p><em>How do you go to school? / How does it work? / How many people are in the room? / How old are you? / How far is it to the market? / How long did you wait?</em></p>
+<p><strong>How many</strong> covers both “how many” and “how much”:</p>
+<pre><code class="language-te">How many book yu have?
+How many water yu want?
+How many this cost?
+</code></pre>
+<p><em>How many books do you have? / How much water do you want? / How much does this cost?</em></p>
+<p><strong>How old</strong> asks age without a noun for “age”:</p>
+<pre><code class="language-te">How old yu be?
+Mi be two ten five year.
+</code></pre>
+<p><em>How old are you? / I am twenty-five years old.</em></p>
+<h2 id="75-questions-with-modals-and-aspect">7.5 Questions with modals and aspect</h2>
+<p>Keep statement order:</p>
+<pre><code class="language-te">Yu can swim?
+Yu can help mi?
+Yu bin de read?
+Yu dun finish?
+Yu wil come tomorrow?
+Yu bin no go?
+</code></pre>
+<p><em>Can you swim? / Can you help me? / Were you reading? / Have you finished? / Will you come tomorrow? / Didn't you go?</em></p>
+<p>Notice <strong>Yu can help mi?</strong>, not <em>Can yu help mi?</em> The modal stays after the subject.</p>
+<h2 id="76-right-and-short-answers">7.6 <code>right?</code> and short answers</h2>
+<p>Use <strong>right?</strong> for confirmation:</p>
+<pre><code class="language-te">Yu bin go, right?
+This be yu book, right?
+Shi can swim, right?
+</code></pre>
+<p><em>You went, right? / This is your book, right? / She can swim, right?</em></p>
+<p>Short answers:</p>
+<pre><code class="language-te">Yu bin go?
+Yes, mi bin go.
+No, mi bin no go.
+</code></pre>
+<pre><code class="language-te">What this be?
+It be mi book.
+</code></pre>
+<h2 id="77-patterns-to-say-aloud">7.7 Patterns to say aloud</h2>
+<ul>
+<li><strong>Where ___ ?</strong> → <strong>Where yu live?</strong> / <strong>Where yu bin go?</strong> / <strong>Where yu friend be?</strong></li>
+<li><strong>What ___ ?</strong> → <strong>What yu want?</strong> / <strong>What this be?</strong> / <strong>What bin happen?</strong></li>
+<li><strong>Who ___ ?</strong> → <strong>Who bin go?</strong> / <strong>Who yu bin see?</strong> / <strong>Who yu bin talk to?</strong></li>
+<li><strong>How ___ ?</strong> → <strong>How yu do it?</strong> / <strong>How old yu be?</strong> / <strong>How many book yu have?</strong></li>
+<li><strong>Why ___ ?</strong> → <strong>Why yu no go?</strong> / <strong>Why shi bin no come?</strong></li>
+</ul>
+<h2 id="drills_6">Drills</h2>
+<h3 id="a-fill-in-the-question-word">A. Fill in the question word</h3>
+<p>Use <strong>who, what, where, when, why, how,</strong> or <strong>which</strong>.</p>
+<ol>
+<li>___ yu live?</li>
+<li>___ bin go?</li>
+<li>___ yu want?</li>
+<li>___ yu no go?</li>
+<li>___ old yu be?</li>
+<li>___ book yu want?</li>
+<li>___ yu wil come?</li>
+</ol>
+<h3 id="b-translate-into-easy-english_5">B. Translate into Easy English</h3>
+<ol>
+<li>What is this?</li>
+<li>Where were you yesterday?</li>
+<li>Who did you see?</li>
+<li>How many books do you have?</li>
+<li>What time is it?</li>
+<li>Why didn't she come?</li>
+<li>Who is your friend?</li>
+<li>Who did you talk to?</li>
+<li>How old is your brother?</li>
+</ol>
+<h3 id="c-correct-the-mistake_5">C. Correct the mistake</h3>
+<ol>
+<li><em>What be this?</em></li>
+<li><em>Where you are?</em></li>
+<li><em>How old be yu brother?</em></li>
+<li><em>Why you no go?</em></li>
+</ol>
+<h3 id="d-write_5">D. Write</h3>
+<p>Ask four questions about a friend. Use at least three different question words.</p>
+<p>Check your answers in the Answer Key.</p>
+<hr />
+<h1 id="lesson-8-adjectives-adverbs-comparison-and-zero-conversion">Lesson 8. Adjectives, adverbs, comparison, and zero conversion</h1>
+<p><strong>Goal:</strong> Describe things and actions without endings, compare them with <code>more</code>, <code>most</code>, <code>less</code>, <code>least</code>, and <code>as ... as</code>, and turn qualities into ideas without adding a suffix.</p>
+<h2 id="81-adjectives-never-change">8.1 Adjectives never change</h2>
+<p>An adjective has one form. It goes before a noun or after <strong>be</strong>:</p>
+<pre><code class="language-te">big book
+new car
+good friend
+beautiful flower
+</code></pre>
+<p><em>a big book / a new car / a good friend / a beautiful flower</em></p>
+<pre><code class="language-te">Book be new.
+Car be big.
+Friend be good.
+Flower be beautiful.
+</code></pre>
+<p><em>The book is new. / The car is big. / The friend is good. / The flower is beautiful.</em></p>
+<p>No <em>-er</em>, no <em>-est</em>, no <em>-ly</em>. The same <strong>big</strong> is used for all sizes, all subjects, and all times.</p>
+<h2 id="82-adjectives-as-adverbs">8.2 Adjectives as adverbs</h2>
+<p>An adjective can describe an action without changing form. It follows the verb:</p>
+<pre><code class="language-te">Hi run fast.
+Shi talk loud.
+Dem work hard.
+Please talk slow.
+Mi understand clear now.
+Shi sing beautiful.
+</code></pre>
+<p><em>He runs fast. / She talks loudly. / They work hard. / Please speak slowly. / I understand clearly now. / She sings beautifully.</em></p>
+<p>If the meaning is unclear, use <strong>with</strong> + noun:</p>
+<pre><code class="language-te">Shi talk with loud sound.
+</code></pre>
+<p><em>She talks with a loud sound.</em></p>
+<h2 id="83-comparison-more-most-less-least-as-as-than">8.3 Comparison: <code>more</code>, <code>most</code>, <code>less</code>, <code>least</code>, <code>as ... as</code>, <code>than</code></h2>
+<p>No adjective takes <em>-er</em> or <em>-est</em>. Use <strong>more</strong>, <strong>most</strong>, <strong>less</strong>, <strong>least</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Meaning</th>
+<th>Easy English</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bigger</td>
+<td><strong>more big</strong></td>
+</tr>
+<tr>
+<td>biggest</td>
+<td><strong>most big</strong></td>
+</tr>
+<tr>
+<td>less big</td>
+<td><strong>less big</strong></td>
+</tr>
+<tr>
+<td>least big</td>
+<td><strong>least big</strong></td>
+</tr>
+<tr>
+<td>as big as</td>
+<td><strong>as big as</strong></td>
+</tr>
+<tr>
+<td>not as big as</td>
+<td><strong>no as big as</strong></td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-te">Jan be more big than mi.
+Jan be most big.
+Jan be less big than mi.
+Jan be least big.
+Jan be as big as mi.
+Jan no be as strong as mi.
+</code></pre>
+<p><em>Jan is bigger than me. / Jan is the biggest. / Jan is less big than me. / Jan is the least big. / Jan is as big as me. / Jan is not as strong as me.</em></p>
+<p><strong>Good</strong> stays <strong>good</strong>:</p>
+<pre><code class="language-te">This book be more good than that book.
+This book be most good.
+</code></pre>
+<p><em>This book is better than that book. / This book is the best.</em></p>
+<p><strong>More</strong> and <strong>most</strong> also work with nouns:</p>
+<pre><code class="language-te">Mi want more water.
+Mi want more book.
+Most person like peace.
+</code></pre>
+<p><em>I want more water. / I want more books. / Most people like peace.</em></p>
+<h2 id="84-degree-very-over-enough-too">8.4 Degree: <code>very</code>, <code>over</code>, <code>enough</code>, <code>too</code></h2>
+<ul>
+<li>
+<p><strong>very</strong> = very:
+  <code>te
+  Mi be very happy.
+  This book be very good.</code>
+  <em>I am very happy. / This book is very good.</em></p>
+</li>
+<li>
+<p><strong>over</strong> before an adjective = too, excessively:
+  <code>te
+  This bag be over heavy.
+  This book be over hard.
+  Mi have over many book.</code>
+  <em>This bag is too heavy. / This book is too difficult. / I have too many books.</em></p>
+</li>
+<li>
+<p><strong>enough</strong> after an adjective:
+  <code>te
+  This book be easy enough.
+  Mi no be strong enough.</code>
+  <em>This book is easy enough. / I am not strong enough.</em></p>
+</li>
+<li>
+<p><strong>too</strong> = also, too (not “excessively”):
+  <code>te
+  Mi go too.
+  Shi like tea too.
+  Mi want go too.</code>
+  <em>I go too. / She likes tea too. / I want to go too.</em></p>
+</li>
+</ul>
+<p>Use <strong>over</strong> for “too much” and <strong>too</strong> for “also.”</p>
+<h2 id="85-zero-conversion-qualities-as-ideas">8.5 Zero conversion: qualities as ideas</h2>
+<p>Any adjective or verb can do the job of a noun without changing form. This is how Easy English says “happiness,” “freedom,” “knowledge,” and similar ideas.</p>
+<pre><code class="language-te">Happy be important.
+Know be power.
+Free be important for every person.
+Safe be first.
+Truth be good.
+Love be strong.
+Hope be good.
+Care be important.
+</code></pre>
+<p><em>Happiness is important. / Knowledge is power. / Freedom is important for every person. / Safety is first. / Truth is good. / Love is strong. / Hope is good. / Care is important.</em></p>
+<p>The same words still do their ordinary jobs:</p>
+<pre><code class="language-te">Mi be happy.
+Mi know hi.
+Mi be free.
+Mi be safe.
+Mi love mi family.
+Mi hope that yu can come.
+Mi care about yu.
+</code></pre>
+<p><em>I am happy. / I know him. / I am free. / I am safe. / I love my family. / I hope that you can come. / I care about you.</em></p>
+<p>More examples:</p>
+<pre><code class="language-te">Mi want happy for mi child.
+Dem fight for free.
+Shi work for peace.
+Know can change world.
+</code></pre>
+<p><em>I want happiness for my child. / They fight for freedom. / She works for peace. / Knowledge can change the world.</em></p>
+<p>No <em>-ness</em>, no <em>-ity</em>, no <em>-tion</em>. The word stays still.</p>
+<h2 id="86-patterns-to-say-aloud">8.6 Patterns to say aloud</h2>
+<ul>
+<li><strong>___ be more ___ than ___ .</strong> → <strong>Jan be more big than mi.</strong></li>
+<li><strong>___ be most ___ .</strong> → <strong>Jan be most big.</strong></li>
+<li><strong>___ be as ___ as ___ .</strong> → <strong>Jan be as big as mi.</strong></li>
+<li><strong>___ be over ___ .</strong> → <strong>This bag be over heavy.</strong></li>
+<li><strong>___ be ___ enough.</strong> → <strong>This book be easy enough.</strong></li>
+<li><strong>___ be important.</strong> → <strong>Happy be important.</strong> / <strong>Free be important.</strong></li>
+<li><strong>Mi want ___ .</strong> → <strong>Mi want free.</strong> / <strong>Mi want happy.</strong> / <strong>Mi want peace.</strong></li>
+</ul>
+<h2 id="drills_7">Drills</h2>
+<h3 id="a-fill-in-more-most-less-least-or-as">A. Fill in <code>more</code>, <code>most</code>, <code>less</code>, <code>least</code>, or <code>as</code></h3>
+<ol>
+<li>Jan be ___ big than mi.</li>
+<li>Jan be ___ big.</li>
+<li>Jan be as big ___ mi.</li>
+<li>This book be ___ hard than that book.</li>
+<li>This book be ___ hard.</li>
+</ol>
+<h3 id="b-translate-into-easy-english_6">B. Translate into Easy English</h3>
+<ol>
+<li>He runs fast.</li>
+<li>She talks loudly.</li>
+<li>This bag is too heavy.</li>
+<li>Happiness is important.</li>
+<li>I want freedom.</li>
+<li>This book is not easy enough.</li>
+<li>Jan is stronger than me.</li>
+<li>I am very happy.</li>
+</ol>
+<h3 id="c-correct-the-mistake_6">C. Correct the mistake</h3>
+<ol>
+<li><em>Hi runs fastly.</em></li>
+<li><em>Jan is bigger than mi.</em></li>
+<li><em>Mi want happiness.</em></li>
+<li><em>This bag is too heavy.</em></li>
+</ol>
+<h3 id="d-write_6">D. Write</h3>
+<ol>
+<li>Compare two things you own. Use <strong>more ... than</strong> at least once.</li>
+<li>Describe how you feel today. Use <strong>very</strong> or <strong>over</strong> at least once.</li>
+</ol>
+<p>Check your answers in the Answer Key.</p>
+<hr />
+<h1 id="lesson-9-possession-place-and-prepositions">Lesson 9. Possession, place, and prepositions</h1>
+<p><strong>Goal:</strong> Say what belongs to whom, where things are, how things move, and what things are for — with no apostrophes and no articles.</p>
+<h2 id="91-possession-owner-before-noun-or-of">9.1 Possession: owner before noun, or <code>of</code></h2>
+<p>Two patterns:</p>
+<ol>
+<li><strong>Owner + noun:</strong> <strong>mi book</strong>, <strong>Jan book</strong>, <strong>dem house</strong>.</li>
+<li><strong>Noun + of + owner:</strong> <strong>book of mi</strong>, <strong>book of Jan</strong>, <strong>house of dem</strong>.</li>
+</ol>
+<pre><code class="language-te">Mi book be new.
+Jan book be new.
+Book of Jan be new.
+Dem house be big.
+House of dem be big.
+</code></pre>
+<p><em>My book is new. / Jan's book is new. / Jan's book is new. / Their house is big. / Their house is big.</em></p>
+<p>For “whose”:</p>
+<pre><code class="language-te">This be book of who?
+It be book of mi.
+</code></pre>
+<p><em>Whose book is this? / It is my book.</em></p>
+<p>No apostrophe, no <em>'s</em>, no <em>mine</em>.</p>
+<h2 id="92-place-be-preposition">9.2 Place: <code>be</code> + preposition</h2>
+<table>
+<thead>
+<tr>
+<th>Preposition</th>
+<th>Meaning</th>
+<th>Example</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>in</strong></td>
+<td>inside</td>
+<td><strong>Book be in bag.</strong></td>
+<td>The book is in the bag.</td>
+</tr>
+<tr>
+<td><strong>on</strong></td>
+<td>on</td>
+<td><strong>Book be on table.</strong></td>
+<td>The book is on the table.</td>
+</tr>
+<tr>
+<td><strong>at</strong></td>
+<td>at (place/time)</td>
+<td><strong>Mi be at school.</strong></td>
+<td>I am at school.</td>
+</tr>
+<tr>
+<td><strong>under</strong></td>
+<td>under, below</td>
+<td><strong>Cat be under chair.</strong></td>
+<td>The cat is under the chair.</td>
+</tr>
+<tr>
+<td><strong>over</strong></td>
+<td>over, above</td>
+<td><strong>Plane be over city.</strong></td>
+<td>The plane is over the city.</td>
+</tr>
+<tr>
+<td><strong>near</strong></td>
+<td>near</td>
+<td><strong>Mi live near market.</strong></td>
+<td>I live near the market.</td>
+</tr>
+<tr>
+<td><strong>between</strong></td>
+<td>between two</td>
+<td><strong>Shop be between school and park.</strong></td>
+<td>The shop is between the school and the park.</td>
+</tr>
+<tr>
+<td><strong>among</strong></td>
+<td>among many</td>
+<td><strong>Hi live among friend.</strong></td>
+<td>He lives among friends.</td>
+</tr>
+<tr>
+<td><strong>behind</strong></td>
+<td>behind</td>
+<td><strong>Car be behind house.</strong></td>
+<td>The car is behind the house.</td>
+</tr>
+<tr>
+<td><strong>before</strong></td>
+<td>before (place/time)</td>
+<td><strong>Mi be before school.</strong></td>
+<td>I am in front of the school.</td>
+</tr>
+<tr>
+<td><strong>after</strong></td>
+<td>after (time/order)</td>
+<td><strong>Mi wil come after work.</strong></td>
+<td>I will come after work.</td>
+</tr>
+<tr>
+<td><strong>through</strong></td>
+<td>through</td>
+<td><strong>Dem walk through park.</strong></td>
+<td>They walk through the park.</td>
+</tr>
+<tr>
+<td><strong>around</strong></td>
+<td>around</td>
+<td><strong>Wi walk around lake.</strong></td>
+<td>We walk around the lake.</td>
+</tr>
+<tr>
+<td><strong>out</strong></td>
+<td>out, outside</td>
+<td><strong>Mi go out.</strong></td>
+<td>I go out.</td>
+</tr>
+<tr>
+<td><strong>up</strong></td>
+<td>up</td>
+<td><strong>Mi go up mountain.</strong></td>
+<td>I go up the mountain.</td>
+</tr>
+<tr>
+<td><strong>down</strong></td>
+<td>down</td>
+<td><strong>Mi go down.</strong></td>
+<td>I go down.</td>
+</tr>
+</tbody>
+</table>
+<p>More examples:</p>
+<pre><code class="language-te">Mi book be in mi bag.
+Cat be under table.
+Tree be near house.
+Shop be between school and park.
+Car be behind house.
+Mi live near market.
+</code></pre>
+<p><em>My book is in my bag. / The cat is under the table. / The tree is near the house. / The shop is between the school and the park. / The car is behind the house. / I live near the market.</em></p>
+<h2 id="93-movement-to-from-in-out-through-around-up-down">9.3 Movement: <code>to</code>, <code>from</code>, <code>in</code>, <code>out</code>, <code>through</code>, <code>around</code>, <code>up</code>, <code>down</code></h2>
+<pre><code class="language-te">Mi go to school.
+Mi go to market.
+Mi come from China.
+Mi go in house.
+Mi go out.
+Dem walk through park.
+Wi walk around lake.
+Mi go up mountain.
+Mi go down.
+</code></pre>
+<p><em>I go to school. / I go to the market. / I come from China. / I go into the house. / I go out. / They walk through the park. / We walk around the lake. / I go up the mountain. / I go down.</em></p>
+<ul>
+<li><strong>to</strong> = direction or goal: <strong>go to school</strong>, <strong>give book to mi</strong>.</li>
+<li><strong>from</strong> = source: <strong>come from China</strong>, <strong>from morning to night</strong>.</li>
+<li><strong>in</strong> with a motion verb = into: <strong>go in house</strong>.</li>
+<li><strong>out</strong> = out: <strong>go out</strong>.</li>
+<li><strong>home</strong> follows <strong>go</strong> directly: <strong>go home</strong>, <strong>come home</strong>. No <strong>to</strong>.</li>
+<li><strong>there</strong> and <strong>here</strong> follow <strong>go</strong> directly: <strong>go there</strong>, <strong>come here</strong>.</li>
+</ul>
+<pre><code class="language-te">Mi go home.
+Mi come home.
+Mi go there.
+Mi come here.
+</code></pre>
+<p><em>I go home. / I come home. / I go there. / I come here.</em></p>
+<h2 id="94-with-without-for-about-of">9.4 <code>with</code>, <code>without</code>, <code>for</code>, <code>about</code>, <code>of</code></h2>
+<table>
+<thead>
+<tr>
+<th>Word</th>
+<th>Use</th>
+<th>Example</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>with</strong></td>
+<td>together; instrument</td>
+<td><strong>Mi go with yu.</strong> <strong>Write with pen.</strong></td>
+<td>I go with you. / Write with a pen.</td>
+</tr>
+<tr>
+<td><strong>without</strong></td>
+<td>without</td>
+<td><strong>Mi no can live without water.</strong></td>
+<td>I cannot live without water.</td>
+</tr>
+<tr>
+<td><strong>for</strong></td>
+<td>benefit; purpose; duration</td>
+<td><strong>This be for yu.</strong> <strong>Mi go for buy food.</strong> <strong>for two day</strong></td>
+<td>This is for you. / I go to buy food. / for two days</td>
+</tr>
+<tr>
+<td><strong>about</strong></td>
+<td>concerning</td>
+<td><strong>Wi talk about work.</strong></td>
+<td>We talk about work.</td>
+</tr>
+<tr>
+<td><strong>of</strong></td>
+<td>belonging; relation</td>
+<td><strong>book of Jan</strong>, <strong>study of life</strong></td>
+<td>Jan's book / biology</td>
+</tr>
+</tbody>
+</table>
+<p>More examples:</p>
+<pre><code class="language-te">Mi go to market with mi friend.
+Mi write with pen.
+Mi no can live without water.
+This gift be for yu.
+Mi go to shop for buy food.
+Wi talk about past.
+Mi have cup of tea.
+</code></pre>
+<p><em>I go to the market with my friend. / I write with a pen. / I cannot live without water. / This gift is for you. / I go to the shop to buy food. / We talk about the past. / I have a cup of tea.</em></p>
+<p><strong>For + verb</strong> is the purpose pattern. There is no <strong>to</strong> before a verb: <strong>Mi go to shop for buy food</strong>, not <em>Mi go to shop to buy food</em>.</p>
+<h2 id="95-there-be-and-place">9.5 <code>There be</code> and place</h2>
+<pre><code class="language-te">There be book on table.
+There be plu book on table.
+There no be water in bottle.
+There be many person in room.
+There no be enough time.
+</code></pre>
+<p><em>There is a book on the table. / There are books on the table. / There is no water in the bottle. / There are many people in the room. / There is not enough time.</em></p>
+<p>Add time:</p>
+<pre><code class="language-te">There bin be problem.
+There wil be rain tomorrow.
+There bin no be water in bottle.
+</code></pre>
+<p><em>There was a problem. / There will be rain tomorrow. / There was no water in the bottle.</em></p>
+<h2 id="96-compound-places">9.6 Compound places</h2>
+<pre><code class="language-te">Mi go to book shop.
+Health house be behind school.
+Mi sleep in sleep room.
+Wi eat morning food in cook room.
+Mi buy food at food shop.
+</code></pre>
+<p><em>I go to the bookshop. / The hospital is behind the school. / I sleep in the bedroom. / We eat breakfast in the kitchen. / I buy food at the restaurant / food shop.</em></p>
+<h2 id="97-patterns-to-say-aloud">9.7 Patterns to say aloud</h2>
+<ul>
+<li><strong>___ be in/on/under/near ___ .</strong> → <strong>Book be on table.</strong> / <strong>Cat be under chair.</strong></li>
+<li><strong>Mi go to ___ .</strong> → <strong>Mi go to school.</strong> / <strong>Mi go to market.</strong> / <strong>Mi go home.</strong></li>
+<li><strong>Mi go to ___ for ___ .</strong> → <strong>Mi go to shop for buy food.</strong></li>
+<li><strong>___ be between ___ and ___ .</strong> → <strong>Shop be between school and park.</strong></li>
+<li><strong>There be ___ in/on ___ .</strong> → <strong>There be book on table.</strong></li>
+<li><strong>This be book of ___ .</strong> → <strong>This be book of Jan.</strong></li>
+</ul>
+<h2 id="drills_8">Drills</h2>
+<h3 id="a-fill-in-the-preposition">A. Fill in the preposition</h3>
+<p>Use <strong>on, near, from, to, between, with,</strong> or <strong>under</strong>.</p>
+<ol>
+<li>Book be ___ table.</li>
+<li>Mi live ___ market.</li>
+<li>Mi come ___ China.</li>
+<li>Mi go ___ school.</li>
+<li>Shop be ___ school and park.</li>
+<li>Mi write ___ pen.</li>
+<li>Cat be ___ chair.</li>
+</ol>
+<h3 id="b-translate-into-easy-english_7">B. Translate into Easy English</h3>
+<ol>
+<li>My book is in my bag.</li>
+<li>Jan's house is near the river.</li>
+<li>I go to the bookshop to buy a dictionary.</li>
+<li>The hospital is behind the school.</li>
+<li>We live between the city and the sea.</li>
+<li>The cat is under the table.</li>
+<li>I go to school by bus.</li>
+</ol>
+<h3 id="c-correct-the-mistake_7">C. Correct the mistake</h3>
+<ol>
+<li><em>Mi book is in bag.</em></li>
+<li><em>Book of Jan's be new.</em></li>
+<li><em>Mi go to school for to buy book.</em></li>
+<li><em>Health house is near school.</em></li>
+</ol>
+<h3 id="d-write_7">D. Write</h3>
+<p>Describe your home in four Easy English sentences. Use at least three different prepositions.</p>
+<p>Check your answers in the Answer Key.</p>
+<hr />
+<h1 id="lesson-10-connectors-clauses-conditionals-and-reported-speech">Lesson 10. Connectors, clauses, conditionals, and reported speech</h1>
+<p><strong>Goal:</strong> Join short sentences into longer ones with <code>and</code>, <code>or</code>, <code>but</code>, <code>so</code>, <code>because</code>, <code>when</code>, <code>before</code>, <code>after</code>, <code>until</code>, <code>if</code>, <code>that</code>, <code>where</code>, and <code>when</code> — without tense backshift.</p>
+<h2 id="101-adding-and-contrasting-and-or-but-so-because">10.1 Adding and contrasting: <code>and</code>, <code>or</code>, <code>but</code>, <code>so</code>, <code>because</code></h2>
+<pre><code class="language-te">Mi like tea and coffee.
+Yu can take tea or coffee.
+Mi want go, but mi no have time.
+Mi bin be sick, so mi bin no go.
+Mi bin no go because mi bin be sick.
+</code></pre>
+<p><em>I like tea and coffee. / You can have tea or coffee. / I want to go, but I don't have time. / I was sick, so I didn't go. / I didn't go because I was sick.</em></p>
+<p>When two verbs share the same subject and time, do not repeat the subject or time particle:</p>
+<pre><code class="language-te">Mi bin eat and drink.
+Mi wil go and see hi.
+Shi can sing and dance.
+</code></pre>
+<p><em>I ate and drank. / I will go and see him. / She can sing and dance.</em></p>
+<p><strong>Because</strong> gives the reason; <strong>so</strong> gives the result:</p>
+<pre><code class="language-te">Mi bin no go because mi bin be sick.
+Mi bin be sick, so mi bin no go.
+</code></pre>
+<p><em>I didn't go because I was sick. / I was sick, so I didn't go.</em></p>
+<h2 id="102-time-clauses-when-before-after-until">10.2 Time clauses: <code>when</code>, <code>before</code>, <code>after</code>, <code>until</code></h2>
+<pre><code class="language-te">When mi arrive, mi wil call yu.
+Mi wil call yu when mi arrive.
+When mi bin be child, mi bin live in village.
+Mi bin see hi when mi bin be at school.
+</code></pre>
+<p><em>When I arrive, I will call you. / I will call you when I arrive. / When I was a child, I lived in a village. / I saw him when I was at school.</em></p>
+<pre><code class="language-te">Mi bin eat before mi bin go.
+Mi wil eat after mi finish work.
+Wash yu hand before yu eat.
+Mi wil wait until yu come.
+Mi no can go until mi finish work.
+</code></pre>
+<p><em>I ate before I went. / I will eat after I finish work. / Wash your hands before you eat. / I will wait until you come. / I cannot go until I finish work.</em></p>
+<p>In a future time clause, use present/default after <strong>when</strong>, <strong>before</strong>, <strong>after</strong>, or <strong>until</strong>, and <strong>wil</strong> in the main clause:</p>
+<pre><code class="language-te">When yu come tomorrow, mi wil be at home.
+Mi wil eat after mi finish work.
+Mi wil wait until yu come.
+</code></pre>
+<p><em>When you come tomorrow, I will be at home. / I will eat after I finish work. / I will wait until you come.</em></p>
+<h2 id="103-if-real-and-hypothetical">10.3 <code>if</code>: real and hypothetical</h2>
+<h3 id="real-conditions">Real conditions</h3>
+<pre><code class="language-te">If it rain tomorrow, mi wil be at home.
+If yu go, mi go too.
+If yu no want go, no go.
+If yu see hi, tell hi.
+</code></pre>
+<p><em>If it rains tomorrow, I will be at home. / If you go, I go too. / If you don't want to go, don't go. / If you see him, tell him.</em></p>
+<h3 id="hypothetical-conditions">Hypothetical conditions</h3>
+<p>Use <strong>bin</strong> in the <strong>if</strong> clause and <strong>wil</strong> in the result:</p>
+<pre><code class="language-te">If mi bin have time, mi wil go with yu.
+If mi bin be yu, mi wil no go.
+If hi bin know, hi wil tell yu.
+If wi bin have more money, wi wil travel more.
+</code></pre>
+<p><em>If I had time, I would go with you. / If I were you, I would not go. / If he knew, he would tell you. / If we had more money, we would travel more.</em></p>
+<p>The pattern is:</p>
+<blockquote>
+<p><strong>If + subject + bin + condition, subject + wil + result</strong></p>
+</blockquote>
+<p>No <em>were</em>. No <em>would</em>. No <em>had</em> as a separate auxiliary.</p>
+<h2 id="104-that-clauses-saying-thinking-knowing-hoping">10.4 <code>that</code> clauses: saying, thinking, knowing, hoping</h2>
+<p><strong>That</strong> introduces a clause after verbs such as <strong>say</strong>, <strong>think</strong>, <strong>know</strong>, <strong>hope</strong>, <strong>believe</strong>, and <strong>tell</strong>.</p>
+<pre><code class="language-te">Mi think that yu be right.
+Shi say that shi wil come.
+Hi know that mi bin no see hi.
+Wi hope that yu can come.
+Dem believe that hi wil help wi.
+</code></pre>
+<p><em>I think that you are right. / She says that she will come. / He knows that I didn't see him. / We hope that you can come. / They believe that he will help us.</em></p>
+<p><strong>That</strong> can be left out after many of these verbs:</p>
+<pre><code class="language-te">Mi think yu be right.
+Mi hope yu can come.
+</code></pre>
+<p><em>I think you are right. / I hope you can come.</em></p>
+<p>There is no backshift inside the <strong>that</strong> clause:</p>
+<pre><code class="language-te">Shi bin say that shi wil come.
+Shi bin say that shi bin be sick.
+Shi bin say that shi be sick.
+</code></pre>
+<p><em>She said that she would come. / She said that she was sick (then). / She said that she is sick (now).</em></p>
+<p>The time particle in the reported clause matches the time meant, not the reporting verb.</p>
+<h2 id="105-relative-clauses-that-where-when">10.5 Relative clauses: <code>that</code>, <code>where</code>, <code>when</code></h2>
+<p>Use <strong>that</strong> for people and things:</p>
+<pre><code class="language-te">Person that teach mi be mi friend.
+Mi see person that teach.
+Book that yu give mi be good.
+This be book that mi want.
+Person that live near mi be health person.
+</code></pre>
+<p><em>The person who teaches me is my friend. / I see the teacher. / The book that you gave me is good. / This is the book that I want. / The person who lives near me is a doctor.</em></p>
+<p>Use <strong>where</strong> for a place and <strong>when</strong> for a time:</p>
+<pre><code class="language-te">House where mi bin born be near river.
+Mi remember day when wi bin meet.
+This be place where wi bin meet.
+</code></pre>
+<p><em>The house where I was born is near the river. / I remember the day when we met. / This is the place where we met.</em></p>
+<p>Do not add a second “there” or “then” inside the relative clause:</p>
+<pre><code class="language-te">House where mi bin born be near river.
+</code></pre>
+<p>Not <em>House where mi bin born there be near river</em>.</p>
+<h2 id="106-reported-speech">10.6 Reported speech</h2>
+<p>Reported speech uses the time particle that matches the meaning. No backshift.</p>
+<table>
+<thead>
+<tr>
+<th>Direct speech</th>
+<th>Reported speech</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mi be sick.</strong></td>
+<td><strong>Hi bin say that hi bin be sick.</strong> (He said he was sick then.)</td>
+</tr>
+<tr>
+<td><strong>Mi be sick.</strong></td>
+<td><strong>Hi bin say that hi be sick.</strong> (He said he is sick now.)</td>
+</tr>
+<tr>
+<td><strong>Mi wil come.</strong></td>
+<td><strong>Hi bin say that hi wil come.</strong> (He said he would come.)</td>
+</tr>
+<tr>
+<td><strong>Mi dun finish.</strong></td>
+<td><strong>Hi bin say that hi dun finish.</strong> (He said he has finished.)</td>
+</tr>
+<tr>
+<td><strong>Mi bin dun finish.</strong></td>
+<td><strong>Hi bin say that hi bin dun finish.</strong> (He said he had finished.)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="107-purpose-for-verb">10.7 Purpose: <code>for</code> + verb</h2>
+<pre><code class="language-te">Mi go to shop for buy food.
+Mi bin go early for catch bus.
+Wi keep money for buy house.
+</code></pre>
+<p><em>I go to the shop to buy food. / I went early to catch the bus. / We save money to buy a house.</em></p>
+<h2 id="108-patterns-to-say-aloud">10.8 Patterns to say aloud</h2>
+<ul>
+<li><strong>Mi ___ because ___ .</strong> → <strong>Mi no go because mi be sick.</strong></li>
+<li><strong>___ , so ___ .</strong> → <strong>Mi bin be sick, so mi bin no go.</strong></li>
+<li><strong>When ___ , ___ .</strong> → <strong>When mi arrive, mi wil call yu.</strong></li>
+<li><strong>If ___ , ___ .</strong> → <strong>If yu go, mi go too.</strong></li>
+<li><strong>If ___ bin ___ , ___ wil ___ .</strong> → <strong>If mi bin have time, mi wil go with yu.</strong></li>
+<li><strong>Mi think that ___ .</strong> → <strong>Mi think that yu be right.</strong></li>
+<li><strong>Person that ___ be ___ .</strong> → <strong>Person that teach mi be mi friend.</strong></li>
+</ul>
+<h2 id="drills_9">Drills</h2>
+<h3 id="a-fill-in-the-connector">A. Fill in the connector</h3>
+<p>Use <strong>but, because, so, When, If,</strong> or <strong>until</strong>.</p>
+<ol>
+<li>Mi want go, ___ mi no have time.</li>
+<li>Mi bin no go ___ mi bin be sick.</li>
+<li>Mi bin be sick, ___ mi bin no go.</li>
+<li>___ mi arrive, mi wil call yu.</li>
+<li>___ yu go, mi go too.</li>
+<li>Mi wil wait ___ yu come.</li>
+</ol>
+<h3 id="b-translate-into-easy-english_8">B. Translate into Easy English</h3>
+<ol>
+<li>If I had time, I would go with you.</li>
+<li>He said that he would come.</li>
+<li>The book that you gave me is good.</li>
+<li>I was sick, so I didn't go.</li>
+<li>This is the house where I was born.</li>
+<li>I will eat after I finish work.</li>
+<li>If I were you, I would not go.</li>
+<li>She said that she had finished.</li>
+</ol>
+<h3 id="c-correct-the-mistake_8">C. Correct the mistake</h3>
+<ol>
+<li><em>Mi bin no go because mi was sick.</em></li>
+<li><em>Person who teach mi be mi friend.</em></li>
+<li><em>If mi had time, mi wil go.</em></li>
+<li><em>Hi said that hi would come.</em></li>
+</ol>
+<h3 id="d-write_8">D. Write</h3>
+<p>Write three sentences: one with <strong>because</strong>, one with <strong>if</strong> (hypothetical), and one with <strong>that</strong>.</p>
+<p>Check your answers in the Answer Key.</p>
+<hr />
+<h1 id="lesson-11-word-building-and-paraphrase">Lesson 11. Word building and paraphrase</h1>
+<p><strong>Goal:</strong> Say things that are not in the 500-word core by building them transparently — and know when to borrow instead.</p>
+<h2 id="111-the-five-tools">11.1 The five tools</h2>
+<p>Use these in order:</p>
+<ol>
+<li><strong>Compound:</strong> modifier + head → <strong>book shop</strong>, <strong>health house</strong>, <strong>word book</strong>.</li>
+<li><strong>Person that + verb:</strong> → <strong>person that teach</strong>, <strong>person that drive</strong>.</li>
+<li><strong>For + verb/noun:</strong> → <strong>room for sleep</strong>, <strong>machine for wash</strong>, <strong>study of life</strong>.</li>
+<li><strong>Zero conversion:</strong> adjective/verb as noun → <strong>Happy be important.</strong> <strong>Know be power.</strong></li>
+<li><strong>Borrow:</strong> names and technical terms → <strong>China</strong>, <strong>Jan</strong>, <strong>computer</strong>, <strong>internet</strong>.</li>
+</ol>
+<h2 id="112-compounds">11.2 Compounds</h2>
+<table>
+<thead>
+<tr>
+<th>Easy English</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>book shop</strong></td>
+<td>bookshop</td>
+</tr>
+<tr>
+<td><strong>food shop</strong></td>
+<td>restaurant, food shop</td>
+</tr>
+<tr>
+<td><strong>health house</strong></td>
+<td>hospital</td>
+</tr>
+<tr>
+<td><strong>book house</strong></td>
+<td>library</td>
+</tr>
+<tr>
+<td><strong>old thing house</strong></td>
+<td>museum</td>
+</tr>
+<tr>
+<td><strong>pray house</strong></td>
+<td>church, temple</td>
+</tr>
+<tr>
+<td><strong>word book</strong></td>
+<td>dictionary</td>
+</tr>
+<tr>
+<td><strong>news paper</strong></td>
+<td>newspaper</td>
+</tr>
+<tr>
+<td><strong>picture book</strong></td>
+<td>picture book</td>
+</tr>
+<tr>
+<td><strong>song book</strong></td>
+<td>songbook</td>
+</tr>
+<tr>
+<td><strong>school bag</strong></td>
+<td>schoolbag</td>
+</tr>
+<tr>
+<td><strong>water bottle</strong></td>
+<td>water bottle</td>
+</tr>
+<tr>
+<td><strong>house key</strong></td>
+<td>house key</td>
+</tr>
+<tr>
+<td><strong>train stop</strong></td>
+<td>train station</td>
+</tr>
+<tr>
+<td><strong>bus stop</strong></td>
+<td>bus stop</td>
+</tr>
+<tr>
+<td><strong>plane place</strong></td>
+<td>airport</td>
+</tr>
+<tr>
+<td><strong>ship place</strong></td>
+<td>port</td>
+</tr>
+<tr>
+<td><strong>car room</strong></td>
+<td>garage</td>
+</tr>
+<tr>
+<td><strong>plant place</strong></td>
+<td>garden</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-te">Mi go to book shop for buy word book.
+Health house be near school.
+Mi sleep in sleep room.
+Wi eat morning food in cook room.
+</code></pre>
+<p><em>I go to the bookshop to buy a dictionary. / The hospital is near the school. / I sleep in the bedroom. / We eat breakfast in the kitchen.</em></p>
+<p>Remember: no hyphen, no plural on the modifier, no <em>-ing</em>. <strong>Sleep room</strong>, not <em>sleeping room</em>.</p>
+<h2 id="113-people-and-jobs-person-that-verb">11.3 People and jobs: <code>person that</code> + verb</h2>
+<table>
+<thead>
+<tr>
+<th>Easy English</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>person that teach</strong></td>
+<td>teacher</td>
+</tr>
+<tr>
+<td><strong>person that learn</strong></td>
+<td>student, learner</td>
+</tr>
+<tr>
+<td><strong>person that study</strong></td>
+<td>student, researcher</td>
+</tr>
+<tr>
+<td><strong>person that write</strong></td>
+<td>writer</td>
+</tr>
+<tr>
+<td><strong>person that drive</strong></td>
+<td>driver</td>
+</tr>
+<tr>
+<td><strong>person that farm</strong></td>
+<td>farmer</td>
+</tr>
+<tr>
+<td><strong>person that sing</strong></td>
+<td>singer</td>
+</tr>
+<tr>
+<td><strong>person that cook</strong></td>
+<td>cook, chef</td>
+</tr>
+<tr>
+<td><strong>person that sell</strong></td>
+<td>seller</td>
+</tr>
+<tr>
+<td><strong>person that buy</strong></td>
+<td>buyer, customer</td>
+</tr>
+<tr>
+<td><strong>person that build</strong></td>
+<td>builder</td>
+</tr>
+<tr>
+<td><strong>person that fix</strong></td>
+<td>repairer, mechanic</td>
+</tr>
+<tr>
+<td><strong>person that lead</strong></td>
+<td>leader</td>
+</tr>
+<tr>
+<td><strong>person that care for sick person</strong></td>
+<td>nurse, caregiver</td>
+</tr>
+<tr>
+<td><strong>health person</strong></td>
+<td>doctor, health worker</td>
+</tr>
+<tr>
+<td><strong>law person</strong></td>
+<td>police officer, lawyer (context)</td>
+</tr>
+<tr>
+<td><strong>business person</strong></td>
+<td>businessperson</td>
+</tr>
+<tr>
+<td><strong>art person</strong></td>
+<td>artist</td>
+</tr>
+<tr>
+<td><strong>music person</strong></td>
+<td>musician</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-te">Person that teach mi be mi friend.
+Mi see person that teach.
+Shi be health person.
+Dem be business person.
+Person that fix car be at work room.
+</code></pre>
+<p><em>The person who teaches me is my friend. / I see the teacher. / She is a doctor / health worker. / They are businesspeople. / The person who fixes cars is at the office.</em></p>
+<p><strong>Do not build a job name from verb + person.</strong> <em>Teach person</em> can be read as “teach a person.” Say <strong>person that teach</strong>. The same for <strong>person that write</strong>, <strong>person that drive</strong>, and so on.</p>
+<h2 id="114-places-and-tools-for-verbnoun">11.4 Places and tools: <code>for</code> + verb/noun</h2>
+<table>
+<thead>
+<tr>
+<th>Easy English</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>room for sleep</strong></td>
+<td>bedroom</td>
+</tr>
+<tr>
+<td><strong>room for cook</strong></td>
+<td>kitchen</td>
+</tr>
+<tr>
+<td><strong>room for wash</strong></td>
+<td>bathroom</td>
+</tr>
+<tr>
+<td><strong>room for study</strong></td>
+<td>study room</td>
+</tr>
+<tr>
+<td><strong>room for eat</strong></td>
+<td>dining room</td>
+</tr>
+<tr>
+<td><strong>room for sit</strong></td>
+<td>living room</td>
+</tr>
+<tr>
+<td><strong>place for park</strong></td>
+<td>parking place</td>
+</tr>
+<tr>
+<td><strong>place for pray</strong></td>
+<td>place of prayer</td>
+</tr>
+<tr>
+<td><strong>place for play</strong></td>
+<td>playground</td>
+</tr>
+<tr>
+<td><strong>tool for write</strong></td>
+<td>writing tool, pen</td>
+</tr>
+<tr>
+<td><strong>tool for cut</strong></td>
+<td>cutting tool, knife</td>
+</tr>
+<tr>
+<td><strong>tool for clean tooth</strong></td>
+<td>toothbrush</td>
+</tr>
+<tr>
+<td><strong>machine for wash clothes</strong></td>
+<td>washing machine</td>
+</tr>
+<tr>
+<td><strong>machine for take picture</strong></td>
+<td>camera</td>
+</tr>
+<tr>
+<td><strong>machine for show picture</strong></td>
+<td>television, screen</td>
+</tr>
+<tr>
+<td><strong>machine for keep food cold</strong></td>
+<td>refrigerator</td>
+</tr>
+<tr>
+<td><strong>machine for make air cold</strong></td>
+<td>air conditioner</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-te">Mi sleep in room for sleep.
+Wi eat in room for eat.
+This be machine for take picture.
+Mi no have machine for keep food cold.
+</code></pre>
+<p><em>I sleep in the bedroom. / We eat in the dining room. / This is a camera. / I don't have a refrigerator.</em></p>
+<p>Avoid verb-initial compounds such as <em>wash machine</em>; they can sound like an imperative (“wash the machine!”). Say <strong>machine for wash</strong>.</p>
+<h2 id="115-fields-of-study-study-of-noun">11.5 Fields of study: <code>study of</code> + noun</h2>
+<table>
+<thead>
+<tr>
+<th>Easy English</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>study of life</strong></td>
+<td>biology</td>
+</tr>
+<tr>
+<td><strong>study of world</strong></td>
+<td>science, natural science</td>
+</tr>
+<tr>
+<td><strong>study of number</strong></td>
+<td>mathematics</td>
+</tr>
+<tr>
+<td><strong>study of language</strong></td>
+<td>linguistics</td>
+</tr>
+<tr>
+<td><strong>study of star</strong></td>
+<td>astronomy</td>
+</tr>
+<tr>
+<td><strong>study of past</strong></td>
+<td>history</td>
+</tr>
+<tr>
+<td><strong>study of health</strong></td>
+<td>medicine (the field)</td>
+</tr>
+<tr>
+<td><strong>study of think</strong></td>
+<td>psychology</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-te">Mi like study of life.
+Shi study language.
+Hi study star.
+Wi study number every day.
+Study of past be important.
+</code></pre>
+<p><em>I like biology. / She studies language / linguistics. / He studies astronomy. / We study mathematics every day. / History is important.</em></p>
+<p>You can also use <strong>study</strong> as a verb with the noun directly:</p>
+<pre><code class="language-te">Mi study life.
+Mi study past.
+</code></pre>
+<p><em>I study biology. / I study history.</em></p>
+<h2 id="116-zero-conversion-qualities-as-ideas">11.6 Zero conversion: qualities as ideas</h2>
+<p>Use an adjective or verb as a noun with no change:</p>
+<pre><code class="language-te">Happy be important.
+Know be power.
+Free be important for every person.
+Safe be first.
+Truth be good.
+Love be strong.
+</code></pre>
+<p><em>Happiness is important. / Knowledge is power. / Freedom is important for every person. / Safety is first. / Truth is good. / Love is strong.</em></p>
+<p>The same words keep their ordinary jobs:</p>
+<pre><code class="language-te">Mi be happy.
+Mi know hi.
+Mi be free.
+Mi be safe.
+Mi love mi family.
+</code></pre>
+<p><em>I am happy. / I know him. / I am free. / I am safe. / I love my family.</em></p>
+<p>More examples:</p>
+<pre><code class="language-te">Mi want happy for mi child.
+Dem fight for free.
+Shi work for peace.
+Know can change world.
+</code></pre>
+<p><em>I want happiness for my child. / They fight for freedom. / She works for peace. / Knowledge can change the world.</em></p>
+<p>No <em>-ness</em>, no <em>-ity</em>, no <em>-tion</em>. The word stays still.</p>
+<h2 id="117-borrowing">11.7 Borrowing</h2>
+<p>Names and technical terms can be borrowed:</p>
+<pre><code class="language-te">Mi study computer.
+Mi live in China.
+Jan be mi friend.
+</code></pre>
+<p><em>I study computers. / I live in China. / Jan is my friend.</em></p>
+<p><strong>Internet</strong> is not in the core. If you need it, borrow it. If you want to stay inside the core, say <strong>world computer group</strong> or <strong>computer place</strong>, but those phrases are less exact. Build when the meaning is transparent; borrow when building would hide the meaning.</p>
+<h2 id="118-a-word-building-checklist">11.8 A word-building checklist</h2>
+<ol>
+<li>Is there a core word already? <strong>good</strong> for <em>fine</em>, <strong>person that teach</strong> for <em>teacher</em>.</li>
+<li>Can I compound two core nouns? <strong>book shop</strong>, <strong>word book</strong>.</li>
+<li>Can I say what it is for? <strong>machine for wash</strong>, <strong>room for sleep</strong>.</li>
+<li>Can I say what it does? <strong>machine for take picture</strong>, <strong>person that help yu</strong>.</li>
+<li>Can I use a <strong>that</strong> clause? <strong>book that make yu think</strong>.</li>
+<li>Can I use zero conversion for an idea? <strong>happy</strong>, <strong>free</strong>, <strong>know</strong>.</li>
+<li>Would building confuse the listener? If yes, borrow.</li>
+</ol>
+<h2 id="drills_10">Drills</h2>
+<h3 id="a-build-the-word">A. Build the word</h3>
+<p>Write the Easy English for each item.</p>
+<ol>
+<li>dictionary</li>
+<li>hospital</li>
+<li>teacher</li>
+<li>bedroom</li>
+<li>washing machine</li>
+<li>library</li>
+<li>newspaper</li>
+<li>breakfast</li>
+<li>biology</li>
+<li>happiness (as a noun)</li>
+</ol>
+<h3 id="b-translate-into-easy-english_9">B. Translate into Easy English</h3>
+<ol>
+<li>The teacher is at the school.</li>
+<li>I want to buy a dictionary.</li>
+<li>The hospital is near the market.</li>
+<li>She works as a doctor.</li>
+<li>Freedom is important for every person.</li>
+<li>Knowledge can change the world.</li>
+</ol>
+<h3 id="c-correct-the-mistake_9">C. Correct the mistake</h3>
+<ol>
+<li><em>Mi see teach person.</em> (Meant: I see the teacher.)</li>
+<li><em>Mi have wash machine.</em></li>
+<li><em>Shi study biology.</em></li>
+<li><em>Happy is important.</em></li>
+</ol>
+<h3 id="d-write_9">D. Write</h3>
+<p>Explain three things in your home using a compound or a <strong>for</strong> phrase. Use at least one <strong>person that</strong> phrase in a fourth sentence.</p>
+<p>Check your answers in the Answer Key.</p>
+<hr />
+<h1 id="lesson-12-reading-writing-and-fluency">Lesson 12. Reading, writing, and fluency</h1>
+<p><strong>Goal:</strong> Put everything together in real reading and writing, then check your progress with a final test.</p>
+<h2 id="121-reading-anas-week">12.1 Reading: Ana’s week</h2>
+<p>Read the passage twice. First for the story. Second for the particles.</p>
+<pre><code class="language-te">Mi name be Ana. Mi live in small town near mountain. Every morning mi stop sleep early and eat morning food with mi family. Mi take bus to school. Mi like study language and past. After school mi help mi mother cook evening food. Yesterday mi bin go to book shop with mi friend. Mi bin buy one word book because mi want learn more word. Mi bin be happy because book shop bin have many good book. Tomorrow mi wil go to park with mi family. Wi wil eat fruit and play game. Mi hope that yu can come to mi town one day.
+</code></pre>
+<h3 id="questions_1">Questions</h3>
+<p>Answer in English, then find the Easy English phrase that supports each answer.</p>
+<ol>
+<li>Where does Ana live?</li>
+<li>What does she like to study?</li>
+<li>What did she buy yesterday?</li>
+<li>Why was she happy?</li>
+<li>What will she do tomorrow?</li>
+</ol>
+<p>Check your answers in the Answer Key.</p>
+<h2 id="122-writing-workshop">12.2 Writing workshop</h2>
+<p>Write five Easy English sentences about your day:</p>
+<ul>
+<li>two about yesterday, using <strong>bin</strong>;</li>
+<li>one about now, using <strong>be</strong> or <strong>de</strong>;</li>
+<li>two about tomorrow, using <strong>wil</strong>;</li>
+<li>use <strong>because</strong> at least once.</li>
+</ul>
+<p>Before you check the sample answer, read your sentences against the five-point checklist:</p>
+<ol>
+<li>Does every verb keep one form?</li>
+<li>Is past marked with <strong>bin</strong> and future with <strong>wil</strong>?</li>
+<li>Is <strong>be</strong> used for states and places, and <strong>de</strong> for ongoing actions?</li>
+<li>Are there any articles (<em>a, an, the</em>) or plural <em>-s</em> endings?</li>
+<li>Is every sentence short enough to follow?</li>
+</ol>
+<h2 id="123-translation-workshop">12.3 Translation workshop</h2>
+<p>Translate into Easy English.</p>
+<ol>
+<li>I have finished my work.</li>
+<li>She had been waiting for two hours.</li>
+<li>If I had time, I would help you.</li>
+<li>The person who teaches me is my friend.</li>
+<li>I want to buy a dictionary.</li>
+<li>She said that she would come.</li>
+</ol>
+<p>Check your answers in the Answer Key.</p>
+<h2 id="124-final-test">12.4 Final test</h2>
+<p>Take the test without looking at the lessons. Write your answers first, then check the Answer Key. A score of 20 out of 25 is a strong pass. A score of 15–19 means review the lessons for the items you missed. Below 15 means repeat the thirty-day plan, focusing on Lessons 3–6.</p>
+<h3 id="part-1-fill-in-the-missing-particle-5-points">Part 1. Fill in the missing particle (5 points)</h3>
+<ol>
+<li>Mi ___ go to market yesterday.</li>
+<li>Shi ___ be at home now.</li>
+<li>Wi ___ see yu tomorrow.</li>
+<li>Mi bin ___ finish work before mi bin leave.</li>
+<li>Dem ___ read now.</li>
+</ol>
+<h3 id="part-2-translate-into-easy-english-10-points">Part 2. Translate into Easy English (10 points)</h3>
+<ol>
+<li>I have eaten.</li>
+<li>She was not at home.</li>
+<li>We had been waiting for two hours.</li>
+<li>They will come tomorrow, right?</li>
+<li>What did you buy?</li>
+<li>If I had money, I would travel.</li>
+<li>The person who teaches me is my friend.</li>
+<li>I want to buy a dictionary.</li>
+<li>My phone is newer than my computer.</li>
+<li>She said that she would come.</li>
+</ol>
+<h3 id="part-3-correct-the-mistake-5-points">Part 3. Correct the mistake (5 points)</h3>
+<ol>
+<li><em>Mi bin went to school.</em></li>
+<li><em>Mi no bin see hi.</em></li>
+<li><em>Mi be read book.</em></li>
+<li><em>Can yu help mi?</em></li>
+<li><em>Person who teach mi be mi friend.</em></li>
+</ol>
+<h3 id="part-4-build-the-word-5-points">Part 4. Build the word (5 points)</h3>
+<ol>
+<li>hospital</li>
+<li>teacher</li>
+<li>bedroom</li>
+<li>washing machine</li>
+<li>biology</li>
+</ol>
+<h2 id="125-after-the-test">12.5 After the test</h2>
+<p>If you passed, you can now:</p>
+<ul>
+<li>read the four readings in <em>Easy English: The Half-Word English</em> without a dictionary;</li>
+<li>write a short message, letter, or diary entry in Easy English;</li>
+<li>explain the seven rules to someone else;</li>
+<li>build words for new objects and ideas;</li>
+<li>switch between Easy English and standard English when you need to.</li>
+</ul>
+<p>The next step is use. Write three sentences in Easy English every day. Read one page of the book aloud every week. Teach one lesson to a friend. A small language stays alive by being used.</p>
+<hr />
+<h1 id="answer-key">Answer Key</h1>
+<p>One correct answer is given for each item. Alternatives in parentheses are also correct. For writing items, a sample answer is given; your own sentence is correct if it follows the seven rules. Read every answer aloud.</p>
+<h2 id="lesson-1">Lesson 1</h2>
+<h3 id="a-fill-in-the-pronoun_1">A. Fill in the pronoun</h3>
+<pre><code class="language-te">Mi be happy.
+Shi see mi.
+Dem book be new.
+Wi be ready.
+Mi see hi.
+Yu be mi friend.
+</code></pre>
+<h3 id="b-translate">B. Translate</h3>
+<pre><code class="language-te">Mi be happy.
+Yu be mi friend.
+Shi see hi.
+Dem house be big.
+Wi be at school.
+Hi talk to self.
+Mi self do it.
+</code></pre>
+<h3 id="c-correct">C. Correct</h3>
+<pre><code class="language-te">Mi be happy.
+Hi be mi friend.
+Mi see self in water.
+Dem house be big.
+</code></pre>
+<h3 id="d-sample-answers">D. Sample answers</h3>
+<pre><code class="language-te">Mi be Jan. Mi be happy. Mi be at home.
+Shi be mi friend. Shi be at school. Mi see shi every day.
+</code></pre>
+<h2 id="lesson-2">Lesson 2</h2>
+<h3 id="a-fill-in-the-missing-word_1">A. Fill in the missing word</h3>
+<pre><code class="language-te">Mi see one book on table.
+Plu book be good.
+Mi have no time today.
+Mi have many friend in city.
+Mi want some water.
+Mi read book every day.
+</code></pre>
+<h3 id="b-translate_1">B. Translate</h3>
+<pre><code class="language-te">Plu book be on table.
+Mi have two sister.
+This be book of Jan.
+There no be water in bottle.
+This be book of who?
+Mi have no money.
+Health house be near school.
+</code></pre>
+<h3 id="c-correct_1">C. Correct</h3>
+<pre><code class="language-te">Mi have two book.
+Book be on table.
+This be book of Jan.
+There no be water in bottle.
+</code></pre>
+<h3 id="d-sample-answers_1">D. Sample answers</h3>
+<pre><code class="language-te">Mi have book, pen, paper, key, and phone.
+Mi have mother, father, and one sister. Mi mother be at home. Mi sister be young.
+There be book on table. There no be water in bottle.
+</code></pre>
+<h2 id="lesson-3">Lesson 3</h2>
+<h3 id="a-fill-in-bin-now-or-wil_1">A. Fill in <code>bin</code>, <code>now</code>, or <code>wil</code></h3>
+<pre><code class="language-te">Mi bin go to market yesterday.
+Mi wil go tomorrow.
+Mi now be at home.
+Wi wil see yu next week.
+Hi bin be at school yesterday.
+Shi now be happy.
+</code></pre>
+<h3 id="b-translate_2">B. Translate</h3>
+<pre><code class="language-te">Mi bin be tired yesterday.
+Shi wil come tomorrow.
+Wi now be at home.
+Dem bin go to market.
+There wil be rain tomorrow.
+Mi see hi every day.
+Shi bin be sick last week.
+</code></pre>
+<h3 id="c-correct_2">C. Correct</h3>
+<pre><code class="language-te">Mi bin go yesterday.
+Hi wil go tomorrow.
+Shi bin be happy last week.
+Wi bin be at home yesterday.
+</code></pre>
+<h3 id="d-sample-answer">D. Sample answer</h3>
+<pre><code class="language-te">Yesterday mi bin be at school. Now mi be at home. Tomorrow mi wil see mi friend.
+</code></pre>
+<h2 id="lesson-4">Lesson 4</h2>
+<h3 id="a-fill-in-no-or-never_1">A. Fill in <code>no</code> or <code>never</code></h3>
+<pre><code class="language-te">Mi no like coffee.
+Hi never go there.
+Mi bin no see hi yesterday.
+Yu wil no be late.
+Shi no be at home now.
+Dem never eat meat.
+</code></pre>
+<h3 id="b-translate_3">B. Translate</h3>
+<pre><code class="language-te">Mi no have time.
+Shi bin no go.
+Wi wil no be late.
+Yu bin see hi?
+Yu be happy?
+No person bin come.
+No talk.
+Yu bin go, right?
+</code></pre>
+<h3 id="c-correct_3">C. Correct</h3>
+<pre><code class="language-te">Mi bin no go.
+Yes, mi bin go.
+Mi no see any person.
+Yu like coffee?
+</code></pre>
+<h3 id="d-sample-answers_2">D. Sample answers</h3>
+<pre><code class="language-te">Yu be tired? Yu bin eat? Yu can swim?
+Mi no like coffee. Mi wil no be late.
+</code></pre>
+<h2 id="lesson-5">Lesson 5</h2>
+<h3 id="a-choose-be-or-de_1">A. Choose <code>be</code> or <code>de</code></h3>
+<pre><code class="language-te">Mi be tired.
+Shi de cook food.
+Hi be health person.
+Wi de work now.
+Dem be ready.
+Mi de teach.
+</code></pre>
+<h3 id="b-fill-in-the-modal">B. Fill in the modal</h3>
+<pre><code class="language-te">Yu must go now.
+Yu should rest.
+Mi can swim.
+Yu no need go.
+Dem can help wi.
+Mi bin can swim when mi bin be young.
+</code></pre>
+<h3 id="c-translate">C. Translate</h3>
+<pre><code class="language-te">Mi de read.
+Shi be person that teach.
+Mi want go home.
+Yu no must go.
+Yu no need go.
+Mi bin no can swim.
+Hi tell mi no go.
+Mi bin should study.
+Mi no de teach; mi be person that teach.
+</code></pre>
+<h3 id="d-correct">D. Correct</h3>
+<pre><code class="language-te">Mi de read.
+Mi be happy.
+Mi want go.
+Yu can help mi?
+Yu no must go.
+</code></pre>
+<h3 id="e-sample-answer">E. Sample answer</h3>
+<pre><code class="language-te">Mi de study Easy English now. Mi be happy. Mi must help mi mother cook evening food.
+</code></pre>
+<h2 id="lesson-6">Lesson 6</h2>
+<h3 id="a-write-the-form_1">A. Write the form</h3>
+<pre><code class="language-te">Mi dun eat.
+Mi bin dun eat.
+Mi wil dun eat.
+Mi dun de read.
+Mi bin dun de read.
+Shi dun de work.
+Dem bin no dun finish.
+Yu bin dun de work?
+</code></pre>
+<h3 id="b-translate_4">B. Translate</h3>
+<pre><code class="language-te">Mi no dun eat.
+Shi dun be sick for two day.
+Wi bin dun leave.
+Hi bin dun de sleep for one hour when mi bin arrive.
+Yu wil dun finish before tomorrow?
+</code></pre>
+<h3 id="c-correct_4">C. Correct</h3>
+<pre><code class="language-te">Mi dun eat.
+Mi be sick.
+Mi no dun finish.
+Shi bin no de read.
+</code></pre>
+<h3 id="d-sample-answer_1">D. Sample answer</h3>
+<pre><code class="language-te">Mi dun eat morning food. Mi de learn Easy English now. Mi dun de wait for bus for ten minute. Mi bin dun finish home work before mi bin eat.
+</code></pre>
+<h2 id="lesson-7">Lesson 7</h2>
+<h3 id="a-fill-in-the-question-word_1">A. Fill in the question word</h3>
+<pre><code class="language-te">Where yu live?
+Who bin go?
+What yu want?
+Why yu no go?
+How old yu be?
+Which book yu want?
+When yu wil come?
+</code></pre>
+<h3 id="b-translate_5">B. Translate</h3>
+<pre><code class="language-te">What this be?
+Where yu bin be yesterday?
+Who yu bin see?
+How many book yu have?
+What time it be?
+Why shi bin no come?
+Who yu friend be?
+Who yu bin talk to?
+How old yu brother be?
+</code></pre>
+<h3 id="c-correct_5">C. Correct</h3>
+<pre><code class="language-te">What this be?
+Where yu be?
+How old yu brother be?
+Why yu no go?
+</code></pre>
+<h3 id="d-sample-answer_2">D. Sample answer</h3>
+<pre><code class="language-te">Who yu friend be? Where hi live? What hi like? How old hi be?
+</code></pre>
+<h2 id="lesson-8">Lesson 8</h2>
+<h3 id="a-fill-in-the-comparison-word">A. Fill in the comparison word</h3>
+<pre><code class="language-te">Jan be more big than mi.
+Jan be most big.
+Jan be as big as mi.
+This book be less hard than that book.
+This book be least hard.
+</code></pre>
+<h3 id="b-translate_6">B. Translate</h3>
+<pre><code class="language-te">Hi run fast.
+Shi talk loud.
+This bag be over heavy.
+Happy be important.
+Mi want free.
+This book no be easy enough.
+Jan be more strong than mi.
+Mi be very happy.
+</code></pre>
+<h3 id="c-correct_6">C. Correct</h3>
+<pre><code class="language-te">Hi run fast.
+Jan be more big than mi.
+Mi want happy.
+This bag be over heavy.
+</code></pre>
+<h3 id="d-sample-answers_3">D. Sample answers</h3>
+<pre><code class="language-te">Mi phone be more new than mi computer. Mi computer be more heavy than mi phone.
+Mi be very happy today. Mi no be over tired.
+</code></pre>
+<h2 id="lesson-9">Lesson 9</h2>
+<h3 id="a-fill-in-the-preposition_1">A. Fill in the preposition</h3>
+<pre><code class="language-te">Book be on table.
+Mi live near market.
+Mi come from China.
+Mi go to school.
+Shop be between school and park.
+Mi write with pen.
+Cat be under chair.
+</code></pre>
+<h3 id="b-translate_7">B. Translate</h3>
+<pre><code class="language-te">Mi book be in mi bag.
+Jan house be near river.
+Mi go to book shop for buy word book.
+Health house be behind school.
+Wi live between city and sea.
+Cat be under table.
+Mi take bus to school.
+</code></pre>
+<h3 id="c-correct_7">C. Correct</h3>
+<pre><code class="language-te">Mi book be in bag.
+Book of Jan be new.
+Mi go to school for buy book.
+Health house be near school.
+</code></pre>
+<h3 id="d-sample-answer_3">D. Sample answer</h3>
+<pre><code class="language-te">Mi house be near market. Mi sleep room be small. Mi book be on table. Mi cook room be near mi sleep room.
+</code></pre>
+<h2 id="lesson-10">Lesson 10</h2>
+<h3 id="a-fill-in-the-connector_1">A. Fill in the connector</h3>
+<pre><code class="language-te">Mi want go, but mi no have time.
+Mi bin no go because mi bin be sick.
+Mi bin be sick, so mi bin no go.
+When mi arrive, mi wil call yu.
+If yu go, mi go too.
+Mi wil wait until yu come.
+</code></pre>
+<h3 id="b-translate_8">B. Translate</h3>
+<pre><code class="language-te">If mi bin have time, mi wil go with yu.
+Hi bin say that hi wil come.
+Book that yu give mi be good.
+Mi bin be sick, so mi bin no go.
+This be house where mi bin born.
+Mi wil eat after mi finish work.
+If mi bin be yu, mi wil no go.
+Shi bin say that shi bin dun finish.
+</code></pre>
+<h3 id="c-correct_8">C. Correct</h3>
+<pre><code class="language-te">Mi bin no go because mi bin be sick.
+Person that teach mi be mi friend.
+If mi bin have time, mi wil go.
+Hi bin say that hi wil come.
+</code></pre>
+<h3 id="d-sample-answer_4">D. Sample answer</h3>
+<pre><code class="language-te">Mi study Easy English because mi want talk with many person. If mi bin have more time, mi wil travel more. Mi think that yu can learn Easy English.
+</code></pre>
+<h2 id="lesson-11">Lesson 11</h2>
+<h3 id="a-build-the-word_1">A. Build the word</h3>
+<pre><code class="language-te">word book
+health house
+person that teach
+sleep room
+machine for wash clothes
+book house
+news paper
+morning food
+study of life
+happy
+</code></pre>
+<h3 id="b-translate_9">B. Translate</h3>
+<pre><code class="language-te">Person that teach be at school.
+Mi want buy word book.
+Health house be near market.
+Shi work as health person.
+Free be important for every person.
+Know can change world.
+</code></pre>
+<h3 id="c-correct_9">C. Correct</h3>
+<pre><code class="language-te">Mi see person that teach.
+Mi have machine for wash.
+Shi study life.
+Happy be important.
+</code></pre>
+<h3 id="d-sample-answer_5">D. Sample answer</h3>
+<pre><code class="language-te">Mi sleep room be small. Mi cook room be near mi sleep room. Mi have machine for wash clothes. Person that fix car be mi friend.
+</code></pre>
+<h2 id="lesson-12">Lesson 12</h2>
+<h3 id="reading-anas-week">Reading: Ana’s week</h3>
+<ol>
+<li>Ana lives in a small town near the mountains. Supporting phrase: <strong>Mi live in small town near mountain.</strong></li>
+<li>She likes to study language and history. Supporting phrase: <strong>Mi like study language and past.</strong></li>
+<li>She bought a dictionary. Supporting phrase: <strong>Mi bin buy one word book.</strong></li>
+<li>She was happy because the bookshop had many good books. Supporting phrase: <strong>Mi bin be happy because book shop bin have many good book.</strong></li>
+<li>She will go to the park with her family, eat fruit, and play a game. Supporting phrase: <strong>Tomorrow mi wil go to park with mi family. Wi wil eat fruit and play game.</strong></li>
+</ol>
+<h3 id="writing-workshop-sample-answer">Writing workshop: sample answer</h3>
+<pre><code class="language-te">Yesterday mi bin go to school with mi friend. Mi bin eat rice and fish for day middle food. Now mi be at home. Tomorrow mi wil help mi mother cook evening food. Mi wil be happy because mi wil see mi friend.
+</code></pre>
+<h3 id="translation-workshop">Translation workshop</h3>
+<pre><code class="language-te">Mi dun finish mi work.
+Shi bin dun de wait for two hour.
+If mi bin have time, mi wil help yu.
+Person that teach mi be mi friend.
+Mi want buy word book.
+Shi bin say that shi wil come.
+</code></pre>
+<h2 id="final-test">Final test</h2>
+<h3 id="part-1-fill-in-the-missing-particle">Part 1. Fill in the missing particle</h3>
+<pre><code class="language-te">Mi bin go to market yesterday.
+Shi now be at home.
+Wi wil see yu tomorrow.
+Mi bin dun finish work before mi bin leave.
+Dem de read now.
+</code></pre>
+<h3 id="part-2-translate">Part 2. Translate</h3>
+<pre><code class="language-te">Mi dun eat.
+Shi bin no be at home.
+Wi bin dun de wait for two hour.
+Dem wil come tomorrow, right?
+What yu bin buy?
+If mi bin have money, mi wil travel.
+Person that teach mi be mi friend.
+Mi want buy word book.
+Mi phone be more new than mi computer.
+Shi bin say that shi wil come.
+</code></pre>
+<h3 id="part-3-correct">Part 3. Correct</h3>
+<pre><code class="language-te">Mi bin go to school.
+Mi bin no see hi.
+Mi de read book.
+Yu can help mi?
+Person that teach mi be mi friend.
+</code></pre>
+<h3 id="part-4-build-the-word">Part 4. Build the word</h3>
+<pre><code class="language-te">health house
+person that teach
+sleep room
+machine for wash clothes
+study of life
+</code></pre>
+<h3 id="scoring">Scoring</h3>
+<ul>
+<li>Part 1: 1 point each.</li>
+<li>Part 2: 1 point each.</li>
+<li>Part 3: 1 point each.</li>
+<li>Part 4: 1 point each.</li>
+<li>Total: 25 points.</li>
+</ul>
+<p><strong>20–25:</strong> strong pass. <strong>15–19:</strong> review the missed lessons. <strong>Below 15:</strong> repeat the thirty-day plan, focusing on Lessons 3–6.</p>
+</main>
+</body>
+</html>

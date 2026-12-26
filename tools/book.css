@@ -1,0 +1,325 @@
+/* Easy English print stylesheet for WeasyPrint */
+
+@page {
+  size: A4;
+  margin: 22mm 19mm 20mm 19mm;
+  @top-center {
+    content: string(chapter);
+    font-family: "DejaVu Sans", sans-serif;
+    font-size: 7.5pt;
+    color: #7a7468;
+    letter-spacing: 0.04em;
+  }
+  @bottom-center {
+    content: counter(page);
+    font-family: "DejaVu Sans", sans-serif;
+    font-size: 8pt;
+    color: #7a7468;
+  }
+}
+
+@page cover {
+  margin: 0;
+  @top-center { content: none; }
+  @bottom-center { content: none; }
+}
+
+@page toc {
+  @top-center { content: none; }
+}
+
+html {
+  font-family: "DejaVu Serif", "Liberation Serif", Georgia, serif;
+  font-size: 10.2pt;
+  line-height: 1.48;
+  color: #22201c;
+}
+
+body { margin: 0; }
+
+/* ---------- cover ---------- */
+
+.cover {
+  page: cover;
+  break-after: page;
+  width: 210mm;
+  height: 297mm;
+  box-sizing: border-box;
+  padding: 28mm 22mm 22mm 22mm;
+  background: #183a3f;
+  color: #f7f0e2;
+  position: relative;
+}
+
+.cover.guide { background: #3c2420; }
+
+.cover .kicker {
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 9pt;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #e6b86a;
+  margin-bottom: 18mm;
+}
+
+.cover h1 {
+  font-family: "DejaVu Serif", Georgia, serif;
+  font-size: 37pt;
+  line-height: 1.02;
+  font-weight: 700;
+  margin: 0 0 6mm 0;
+  color: #fffaf0;
+  break-before: avoid;
+  string-set: none;
+}
+
+.cover h2 {
+  font-family: "DejaVu Serif", Georgia, serif;
+  font-size: 16pt;
+  line-height: 1.25;
+  font-weight: 400;
+  font-style: italic;
+  margin: 0 0 14mm 0;
+  color: #e8dcc6;
+}
+
+.cover .rule {
+  width: 28mm;
+  height: 2.2mm;
+  background: #e6b86a;
+  margin: 0 0 12mm 0;
+}
+
+.cover .pitch {
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  color: #e8dcc6;
+  max-width: 135mm;
+  margin-bottom: 12mm;
+}
+
+.cover .sample {
+  width: 128mm;
+  border-left: 2mm solid #e6b86a;
+  padding: 4mm 0 4mm 6mm;
+  background: rgba(255, 255, 255, 0.055);
+  font-family: "DejaVu Sans Mono", monospace;
+  font-size: 12.5pt;
+  line-height: 1.75;
+  color: #fffaf0;
+}
+
+.cover .sample span {
+  display: block;
+  font-family: "DejaVu Serif", serif;
+  font-size: 9pt;
+  font-style: italic;
+  color: #d7c8ad;
+  margin: 0 0 3mm 0;
+}
+
+.cover .footer {
+  position: absolute;
+  left: 22mm;
+  right: 22mm;
+  bottom: 22mm;
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 8.5pt;
+  letter-spacing: 0.08em;
+  color: #cdbb9d;
+  border-top: 0.4pt solid rgba(230, 184, 106, 0.55);
+  padding-top: 4mm;
+}
+
+/* ---------- toc ---------- */
+
+.toc-page {
+  page: toc;
+  break-after: page;
+}
+
+.toc-page h1 {
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 22pt;
+  letter-spacing: 0.02em;
+  color: #183a3f;
+  margin: 0 0 9mm 0;
+  padding-bottom: 4mm;
+  border-bottom: 1.2pt solid #c9b48b;
+  break-before: avoid;
+  string-set: none;
+}
+
+.guide .toc-page h1 { color: #3c2420; }
+
+.toc-page ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 10.5pt;
+}
+
+.toc-page li {
+  margin: 0 0 3.2mm 0;
+  padding-bottom: 2.4mm;
+  border-bottom: 0.4pt solid #e1d8c8;
+}
+
+.toc-page li a {
+  color: #22201c;
+  text-decoration: none;
+}
+
+.toc-page li a::after {
+  content: target-counter(attr(href), page);
+  float: right;
+  color: #7a7468;
+  font-size: 9.5pt;
+}
+
+/* ---------- body ---------- */
+
+.content h1 {
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 21pt;
+  line-height: 1.16;
+  color: #183a3f;
+  margin: 0 0 7mm 0;
+  padding-bottom: 4mm;
+  border-bottom: 1.2pt solid #c9b48b;
+  break-before: page;
+  page-break-before: always;
+  string-set: chapter content();
+}
+
+.guide .content h1 { color: #3c2420; }
+
+.content h2 {
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 13.2pt;
+  line-height: 1.25;
+  color: #2c2a25;
+  margin: 8mm 0 2.6mm 0;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.content h3 {
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 11pt;
+  color: #3e3a33;
+  margin: 6mm 0 2mm 0;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.content p {
+  margin: 0 0 3.1mm 0;
+  orphans: 2;
+  widows: 2;
+}
+
+.content a { color: #1f5660; text-decoration: none; }
+
+.content strong { color: #171613; }
+
+.content blockquote {
+  margin: 4mm 0 5mm 0;
+  padding: 3.5mm 5mm;
+  background: #f4efe4;
+  border-left: 1.2mm solid #c9a35a;
+  font-size: 9.8pt;
+}
+
+.content blockquote p { margin: 0 0 1.8mm 0; }
+.content blockquote p:last-child { margin-bottom: 0; }
+
+.content hr {
+  border: none;
+  border-top: 0.4pt solid #ded4c2;
+  margin: 7mm 0;
+}
+
+.content ul, .content ol {
+  margin: 0 0 3.4mm 0;
+  padding-left: 6.5mm;
+}
+
+.content li { margin-bottom: 1.2mm; }
+
+.content code {
+  font-family: "DejaVu Sans Mono", monospace;
+  font-size: 0.88em;
+  background: #f1ebde;
+  padding: 0.3mm 1mm;
+  border-radius: 1.2mm;
+}
+
+.content pre {
+  font-family: "DejaVu Sans Mono", monospace;
+  font-size: 9.3pt;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #f4efe4;
+  border-left: 1.1mm solid #2a6570;
+  margin: 2.5mm 0 2.2mm 0;
+  padding: 3.2mm 4mm;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.guide .content pre { border-left-color: #8a4a3a; }
+
+.content pre code {
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  font-size: inherit;
+}
+
+.content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2.8mm 0 5mm 0;
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 8.7pt;
+  line-height: 1.38;
+}
+
+.content thead { display: table-header-group; }
+
+.content th {
+  background: #e9e1d1;
+  color: #22201c;
+  text-align: left;
+  font-weight: 700;
+  padding: 1.5mm 1.8mm;
+  border-bottom: 0.6pt solid #b9ab91;
+}
+
+.content td {
+  padding: 1.4mm 1.8mm;
+  border-bottom: 0.35pt solid #ded5c4;
+  vertical-align: top;
+}
+
+.content tr { break-inside: avoid; page-break-inside: avoid; }
+
+.content em { color: #4a453c; }
+
+.content p > em:only-child {
+  color: #5c574e;
+  font-size: 9.8pt;
+}
+
+/* keep the 500-row lexicon readable */
+.content table td:first-child { white-space: nowrap; }
+.content h2#alphabetical-lexicon {
+  break-before: page;
+  page-break-before: always;
+}
+
+.cover, .toc-page, .content { overflow-wrap: break-word; }
