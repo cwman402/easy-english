@@ -16,6 +16,13 @@ This repository contains the finished **language book**, the **learning guide**,
 
 ---
 
+## Watch the video
+
+- **YouTube:** https://youtu.be/-5vYzd2eMho — *Easy English: The 500-Word English With No Tenses* (14:59)
+- **Playlist:** https://www.youtube.com/playlist?list=PLQ9eJhEkhfEY — Easy English
+
+---
+
 ## What is in this folder
 
 | File | What it is |
